@@ -85,9 +85,167 @@ y no garantizan una precisión universal del 100%.
 - Una puntuación superior a 21 implica derrota.
 - El dealer se planta desde 17, incluyendo 17 blando.
 - La segunda carta del dealer permanece oculta hasta su revelación.
+- El Blackjack natural tiene prioridad sobre un 21 ordinario.
+- Dos Blackjack naturales producen empate.
+- Los resultados se calculan individualmente contra el dealer.
+- No se implementan apuestas monetarias, división de manos,
+  doblar, seguro ni rendición.
+- Si todos los jugadores superan 21, el dealer revela su carta
+  oculta sin consumir cartas adicionales innecesarias.
+- La memoria de la baraja se conserva entre rondas.
+- La baraja se reinicia únicamente tras confirmar su mezcla física.
 
 Los límites de cartas son adaptaciones del prototipo
 debido a las restricciones físicas del montaje.
+
+## Motor central de Blackjack
+
+El motor central está implementado en Python y es independiente
+de la interfaz gráfica, la cámara, el lector NFC, Prolog y el ESP32.
+
+Administra las manos oficiales, las puntuaciones, los eventos,
+las transiciones de estado, los resultados y la memoria de la baraja.
+
+### Arquitectura del motor
+
+| Archivo | Responsabilidad |
+|---|---|
+| `rules.py` | Configuración y reglas oficiales del prototipo |
+| `cards.py` | Identidades, valores y normalización de las 52 cartas |
+| `hand.py` | Administración de manos y puntuaciones |
+| `deck.py` | Memoria de cartas públicas, privadas y reservadas |
+| `states.py` | Estados, eventos y transiciones permitidas |
+| `results.py` | Comparación de manos y resultados individuales |
+| `game_engine.py` | Coordinación de la sesión completa |
+| `__init__.py` | Definición del paquete Blackjack |
+
+### Máquina de estados
+
+El motor implementa 13 estados generales:
+
+| Estado | Responsabilidad |
+|---|---|
+| `WELCOME` | Bienvenida |
+| `SELECT_PLAYERS` | Selección de jugadores |
+| `CONFIRM_START` | Confirmación de inicio |
+| `SHUFFLE_REQUIRED` | Solicitud de mezcla |
+| `INITIAL_DEAL` | Reparto inicial alternado |
+| `PLAYER_TURN` | Decisiones del jugador |
+| `PLAYER_WAIT_CARD` | Espera de carta adicional |
+| `DEALER_REVEAL` | Revelación de la carta oculta |
+| `DEALER_TURN` | Evaluación automática del dealer |
+| `DEALER_WAIT_CARD` | Espera de carta adicional del dealer |
+| `ROUND_RESULTS` | Resultados individuales |
+| `ROUND_MENU` | Menú de continuación |
+| `SESSION_ENDED` | Finalización de la sesión |
+
+Las acciones se procesan mediante eventos independientes
+del dispositivo que los genera.
+
+La interfaz futura podrá producir los mismos eventos mediante
+teclado, reconocimiento de voz o identificación NFC.
+
+### Memoria de la baraja
+
+El sistema conserva las identidades de las cartas utilizadas
+durante toda la sesión, incluso al cambiar de ronda o jugadores.
+
+Para iniciar una ronda se requiere la capacidad máxima
+de consumo correspondiente:
+
+| Jugadores | Cartas mínimas disponibles |
+|---:|---:|
+| 1 | 9 |
+| 2 | 13 |
+| 3 | 17 |
+
+Si la cantidad disponible es insuficiente, el sistema solicita
+recoger y mezclar físicamente las 52 cartas.
+
+La confirmación de mezcla reinicia la memoria de la baraja,
+pero conserva la numeración de las rondas de la sesión.
+
+La memoria actualmente reside en RAM y no se recupera
+automáticamente después de cerrar el programa.
+
+### Información pública y privada
+
+El motor admite dos modalidades para la carta oculta del dealer:
+
+- Registro de una carta reservada cuya identidad aún se desconoce.
+- Registro privado de una identidad conocida mediante un evento NFC.
+
+En ambos casos, la información pública muestra la carta oculta
+como `??` hasta su revelación.
+
+Revelar una carta modifica el conocimiento público de la baraja,
+pero no vuelve a descontar una carta físicamente utilizada.
+
+El futuro sistema experto utilizará información pública,
+sin recibir la identidad privada de la carta oculta.
+
+La modalidad NFC ha sido validada mediante eventos simulados.
+La integración con el lector físico permanece pendiente.
+
+### Validación integral del motor
+
+Validación GAME-04.8 realizada el 4 de diciembre de 2026.
+
+Las pruebas utilizan barajas simuladas, semillas reproducibles,
+decisiones variadas y algoritmos independientes para verificar
+puntuaciones y resultados.
+
+| Indicador | Resultado |
+|---|---:|
+| Configuraciones evaluadas | 6 |
+| Sesiones completas | 600 |
+| Rondas completas | 3000 |
+| Resultados individuales correctos | 6000/6000 |
+| Pares de sesiones NFC equivalentes | 300/300 |
+| Eventos válidos procesados | 45688 |
+| Eventos inválidos rechazados | 30764 |
+| Comprobaciones de estado | 30628 |
+| Cartas consumidas | 24352 |
+| Mezclas confirmadas | 200 |
+| Estados generales cubiertos | 13/13 |
+| Tiempo en BlackjackPrototype | 11.074 segundos |
+| Tiempo en BlackjackFinal | 10.979 segundos |
+
+La prueba fue ejecutada satisfactoriamente en ambos repositorios,
+utilizando sus respectivos entornos virtuales.
+
+Todos los contadores funcionales coincidieron.
+
+### Resultados de las partidas simuladas
+
+| Resultado | Cantidad |
+|---|---:|
+| Victorias | 1890 |
+| Derrotas | 3882 |
+| Empates | 228 |
+| Total | 6000 |
+
+Las decisiones de los jugadores durante esta validación fueron
+variadas mediante un generador pseudoaleatorio.
+
+Estos resultados no representan la efectividad del futuro
+sistema experto ni de sus recomendaciones.
+
+### Integridad del motor validado
+
+SHA256 de `src/blackjack/game_engine.py`:
+
+    d2aff79b4f2b197b9a8afa88dfccdae38b5a3031afe01e8898cb213d49c900fa
+
+La transferencia HITO-01 incluyó ocho archivos del paquete
+Blackjack y una prueba integral permanente.
+
+Los nueve archivos fueron verificados mediante SHA256,
+con un tamaño total de 70172 bytes.
+
+La validación confirma el funcionamiento del núcleo en los
+escenarios evaluados. No constituye una prueba exhaustiva
+de todas las partidas posibles ni una validación del hardware.
 
 ## Estructura
 
@@ -126,6 +284,13 @@ Se requiere Python 3.12.
 
 ## Herramientas disponibles
 
+### Validación integral del motor central
+
+    python tests/test_game_engine_integration.py
+
+La prueba ejecuta 600 sesiones y 3000 rondas completas
+sin requerir cámara, lector NFC, Prolog ni ESP32.
+
 ### Reconocimiento integrado de cartas
 
     python src/vision/test_recognition_all_zones_v7_1_52.py
@@ -162,6 +327,10 @@ El repositorio conserva:
 - Checkpoints y modelo ligero de inferencia.
 - Matrices de confusión.
 - Resultados de estabilidad temporal.
+- Código del motor central de Blackjack.
+- Máquina de estados y eventos.
+- Prueba integral reproducible de 3000 rondas.
+- Evidencia documentada de integridad SHA256.
 
 ## Estado del desarrollo
 
@@ -172,11 +341,18 @@ El repositorio conserva:
 - [x] Reconocimiento en tiempo real.
 - [x] Herramienta de calibración HD.
 - [x] Migración al repositorio definitivo.
-- [ ] Motor definitivo de Blackjack.
-- [ ] Máquina de estados y gestión de turnos.
+- [x] Motor definitivo de Blackjack.
+- [x] Máquina de estados y gestión de turnos.
+- [x] Memoria acumulativa de la baraja.
+- [x] Resultados individuales y múltiples rondas.
+- [x] Validación integral del motor central.
+- [x] Transferencia selectiva del motor a BlackjackFinal.
 - [ ] Control mediante teclado.
-- [ ] Interfaz gráfica definitiva.
 - [ ] Actualización del sistema experto Prolog.
+- [ ] Motor probabilístico y cálculo de valor esperado.
+- [ ] Recomendaciones con justificaciones dinámicas.
+- [ ] Integración del reconocimiento CNN52 con el motor.
+- [ ] Interfaz gráfica definitiva.
 - [ ] Integración del lector NFC.
 - [ ] Comunicación con ESP32-S3.
 - [ ] Reconocimiento de comandos de voz.
@@ -192,6 +368,15 @@ El repositorio conserva:
 - Validación pendiente del modelo definitivo en el salón.
 - Los módulos anteriores de NFC, probabilidades y Prolog
   requieren adaptación a las reglas definitivas.
+- La validación NFC del motor corresponde a eventos simulados,
+  no a pruebas con el lector físico.
+- La memoria de la baraja se conserva únicamente durante
+  la ejecución del programa.
+- La mezcla física depende de la confirmación del operador.
+- La calidad de las recomendaciones inteligentes todavía
+  no ha sido evaluada.
+- La función definitiva de la CNN52 dentro del flujo de
+  confirmación de cartas permanece pendiente de decisión.
 
 ## Historial del proyecto
 
@@ -206,5 +391,34 @@ https://github.com/JNucamendiMorales/BlackjackPrototype
 Commit de origen:
 d997272aaaffb97c2e0aacfa6309ed8d3505d10f
 
-El desarrollo del sistema definitivo continuará exclusivamente
-en BlackjackFinal.
+### Metodología de desarrollo
+
+El proyecto mantiene dos repositorios independientes:
+
+| Repositorio | Responsabilidad |
+|---|---|
+| BlackjackPrototype | Desarrollo, experimentación y validación |
+| BlackjackFinal | Componentes estables previamente validados |
+
+Las nuevas funcionalidades se desarrollan inicialmente
+en BlackjackPrototype.
+
+Una vez superadas las pruebas correspondientes, los componentes
+estables se transfieren selectivamente a BlackjackFinal,
+verificando su integridad y funcionamiento en destino.
+
+No se realiza una sincronización completa entre repositorios.
+
+Los respaldos temporales, archivos experimentales y entornos
+virtuales no forman parte de las transferencias definitivas.
+
+### Hitos completados
+
+| Hito | Componente | Estado |
+|---|---|---|
+| VISIÓN | CNN52 definitiva y evidencia académica | Completado |
+| HITO-01 | Motor central y validación integral | Completado en destino |
+
+Las próximas etapas corresponden al control mediante teclado,
+el sistema experto Prolog, el motor probabilístico,
+las justificaciones dinámicas y la integración física.

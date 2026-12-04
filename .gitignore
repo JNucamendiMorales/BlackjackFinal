@@ -1,0 +1,55 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Configuracion privada
+.env
+.env.*
+!.env.example
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos temporales y respaldos
+*.log
+*.tmp
+*.bak
+*.bak_*
+*~
+
+# Estado local del juego
+/data/deck_state.json
+/data/game_state.json
+/logs/
+
+# Modelos entrenados
+*.pt
+*.pth
+*.onnx
+
+# CNN definitiva V7.1 - 52 clases
+!/models/v7_1_definitive_01/best_model.pth
+!/models/v7_1_definitive_01/last_model.pth
+!/models/v7_1_definitive_01/inference_model.pth
+
+# Archivos compilados del firmware
+.pio/
+**/build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# El dataset, las auditorias, las evaluaciones
+# y los recursos de audio deben conservarse.

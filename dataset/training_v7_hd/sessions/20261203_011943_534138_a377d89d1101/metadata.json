@@ -1,0 +1,175 @@
+{
+  "capture_id": "20261203_011943_534138_a377d89d1101",
+  "session_id": "6a41cc259afa",
+  "timestamp": "2026-12-03T01:19:43.534138",
+  "profile": "HOME",
+  "resolution": "1280x720",
+  "height_cm": 50.0,
+  "lighting": "1",
+  "config": "config/game_zones_hd_school_v3.json",
+  "calibration_file": "game_zones_hd_school_v3.json",
+  "lighting_detail": "F2",
+  "zones": {
+    "PLAYER_3": {
+      "detector": "V7.1",
+      "roi": [
+        5,
+        6,
+        512,
+        441
+      ],
+      "indices": [
+        {
+          "session_id": "6a41cc259afa",
+          "capture_id": "20261203_011943_534138_a377d89d1101",
+          "timestamp": "2026-12-03T01:19:43.534138",
+          "profile": "HOME",
+          "resolution": "1280x720",
+          "height_cm": 50.0,
+          "lighting": "1",
+          "zone": "PLAYER_3",
+          "detector_version": "V7.1",
+          "index_number": 1,
+          "dealing_direction": "bottom_left_to_top_right",
+          "normalized_position": 1,
+          "hand_size": 1,
+          "corner_x": 315,
+          "corner_y": 293,
+          "frame_x": 320,
+          "frame_y": 299,
+          "relative_x": 0.6213,
+          "relative_y": 0.6736,
+          "spatial_position": "",
+          "detection_method": "Otsu_contorno",
+          "label": "7_P",
+          "calibration_file": "game_zones_hd_school_v3.json",
+          "lighting_detail": "F2",
+          "image_path": "dataset/training_v7_hd/images/20261203_011943_534138_a377d89d1101_PLAYER_3_1_7_P.png",
+          "width": 33,
+          "height": 57
+        }
+      ]
+    },
+    "PLAYER_2": {
+      "detector": "V7.1",
+      "roi": [
+        521,
+        8,
+        807,
+        442
+      ],
+      "indices": [
+        {
+          "session_id": "6a41cc259afa",
+          "capture_id": "20261203_011943_534138_a377d89d1101",
+          "timestamp": "2026-12-03T01:19:43.534138",
+          "profile": "HOME",
+          "resolution": "1280x720",
+          "height_cm": 50.0,
+          "lighting": "1",
+          "zone": "PLAYER_2",
+          "detector_version": "V7.1",
+          "index_number": 1,
+          "dealing_direction": "bottom_left_to_top_right",
+          "normalized_position": 1,
+          "hand_size": 1,
+          "corner_x": 35,
+          "corner_y": 298,
+          "frame_x": 556,
+          "frame_y": 306,
+          "relative_x": 0.1224,
+          "relative_y": 0.6866,
+          "spatial_position": "",
+          "detection_method": "Otsu_contorno",
+          "label": "5_C",
+          "calibration_file": "game_zones_hd_school_v3.json",
+          "lighting_detail": "F2",
+          "image_path": "dataset/training_v7_hd/images/20261203_011943_534138_a377d89d1101_PLAYER_2_1_5_C.png",
+          "width": 33,
+          "height": 55
+        }
+      ]
+    },
+    "PLAYER_1": {
+      "detector": "V7.1",
+      "roi": [
+        819,
+        8,
+        1265,
+        441
+      ],
+      "indices": [
+        {
+          "session_id": "6a41cc259afa",
+          "capture_id": "20261203_011943_534138_a377d89d1101",
+          "timestamp": "2026-12-03T01:19:43.534138",
+          "profile": "HOME",
+          "resolution": "1280x720",
+          "height_cm": 50.0,
+          "lighting": "1",
+          "zone": "PLAYER_1",
+          "detector_version": "V7.1",
+          "index_number": 1,
+          "dealing_direction": "bottom_left_to_top_right",
+          "normalized_position": 1,
+          "hand_size": 1,
+          "corner_x": 29,
+          "corner_y": 298,
+          "frame_x": 848,
+          "frame_y": 306,
+          "relative_x": 0.065,
+          "relative_y": 0.6882,
+          "spatial_position": "",
+          "detection_method": "Otsu_contorno",
+          "label": "10_D",
+          "calibration_file": "game_zones_hd_school_v3.json",
+          "lighting_detail": "F2",
+          "image_path": "dataset/training_v7_hd/images/20261203_011943_534138_a377d89d1101_PLAYER_1_1_10_D.png",
+          "width": 34,
+          "height": 55
+        }
+      ]
+    },
+    "DEALER": {
+      "detector": "ESTABLE_MAX5",
+      "roi": [
+        7,
+        451,
+        1267,
+        705
+      ],
+      "indices": [
+        {
+          "session_id": "6a41cc259afa",
+          "capture_id": "20261203_011943_534138_a377d89d1101",
+          "timestamp": "2026-12-03T01:19:43.534138",
+          "profile": "HOME",
+          "resolution": "1280x720",
+          "height_cm": 50.0,
+          "lighting": "1",
+          "zone": "DEALER",
+          "detector_version": "ESTABLE_MAX5",
+          "index_number": 1,
+          "dealing_direction": "left_to_right",
+          "normalized_position": 3,
+          "hand_size": 1,
+          "corner_x": 603,
+          "corner_y": 56,
+          "frame_x": 610,
+          "frame_y": 507,
+          "relative_x": 0.4786,
+          "relative_y": 0.2205,
+          "spatial_position": 3,
+          "detection_method": "Otsu 4 vertices",
+          "label": "7_C",
+          "calibration_file": "game_zones_hd_school_v3.json",
+          "lighting_detail": "F2",
+          "image_path": "dataset/training_v7_hd/images/20261203_011943_534138_a377d89d1101_DEALER_1_7_C.png",
+          "width": 67,
+          "height": 171
+        }
+      ]
+    }
+  },
+  "total_images": 4
+}

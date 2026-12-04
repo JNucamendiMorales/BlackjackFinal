@@ -1,0 +1,361 @@
+{
+    "test_id": "TEMP52-01B",
+    "elapsed_seconds": 30.01436174400078,
+    "frames": 617,
+    "completed_duration": true,
+    "expected_cards": 17,
+    "card_opportunities": 10489,
+    "correct": 10489,
+    "wrong": 0,
+    "missing": 0,
+    "unmatched_detections": 0,
+    "temporal_accuracy": 1.0,
+    "perfect_frames": 617,
+    "perfect_frame_rate": 1.0,
+    "frames_with_unmatched": 0,
+    "fps": 20.55682560444001,
+    "mean_cycle_ms": 48.64236001131099,
+    "p95_cycle_ms": 53.49599299970578,
+    "cards": [
+        {
+            "zone": "PLAYER_3",
+            "true_label": "4_C",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.99976758294206,
+            "confidence_min": 0.9953262805938721,
+            "confidence_max": 0.9999874830245972,
+            "confidence_std": 0.0003146178109466143,
+            "prediction_frequency": {
+                "4_C": 617
+            }
+        },
+        {
+            "zone": "PLAYER_3",
+            "true_label": "5_D",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9912320518416369,
+            "confidence_min": 0.9708178639411926,
+            "confidence_max": 0.9979573488235474,
+            "confidence_std": 0.0047371382949172825,
+            "prediction_frequency": {
+                "5_D": 617
+            }
+        },
+        {
+            "zone": "PLAYER_3",
+            "true_label": "J_T",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.999967945259626,
+            "confidence_min": 0.9952439665794373,
+            "confidence_max": 0.9999980926513672,
+            "confidence_std": 0.00020302092093521325,
+            "prediction_frequency": {
+                "J_T": 617
+            }
+        },
+        {
+            "zone": "PLAYER_3",
+            "true_label": "K_T",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9997461673892685,
+            "confidence_min": 0.9991496801376343,
+            "confidence_max": 0.9999803304672241,
+            "confidence_std": 0.0001218065856268898,
+            "prediction_frequency": {
+                "K_T": 617
+            }
+        },
+        {
+            "zone": "PLAYER_2",
+            "true_label": "3_C",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9926290905263088,
+            "confidence_min": 0.9829577803611755,
+            "confidence_max": 0.9974191188812256,
+            "confidence_std": 0.0020262589277024643,
+            "prediction_frequency": {
+                "3_C": 617
+            }
+        },
+        {
+            "zone": "PLAYER_2",
+            "true_label": "5_C",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.954779195920768,
+            "confidence_min": 0.9079664945602417,
+            "confidence_max": 0.9764413833618164,
+            "confidence_std": 0.010325703261630598,
+            "prediction_frequency": {
+                "5_C": 617
+            }
+        },
+        {
+            "zone": "PLAYER_2",
+            "true_label": "3_T",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9993295922658045,
+            "confidence_min": 0.9917187690734863,
+            "confidence_max": 0.9998520612716675,
+            "confidence_std": 0.0005856903129236779,
+            "prediction_frequency": {
+                "3_T": 617
+            }
+        },
+        {
+            "zone": "PLAYER_2",
+            "true_label": "5_T",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9999644607547037,
+            "confidence_min": 0.9998754262924194,
+            "confidence_max": 0.9999887943267822,
+            "confidence_std": 1.7256989041888243e-05,
+            "prediction_frequency": {
+                "5_T": 617
+            }
+        },
+        {
+            "zone": "PLAYER_1",
+            "true_label": "8_D",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.987446283308768,
+            "confidence_min": 0.9721730351448059,
+            "confidence_max": 0.9905161261558533,
+            "confidence_std": 0.0024086497723926,
+            "prediction_frequency": {
+                "8_D": 617
+            }
+        },
+        {
+            "zone": "PLAYER_1",
+            "true_label": "6_D",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9937590119131574,
+            "confidence_min": 0.967078685760498,
+            "confidence_max": 0.9982195496559143,
+            "confidence_std": 0.003121270184168147,
+            "prediction_frequency": {
+                "6_D": 617
+            }
+        },
+        {
+            "zone": "PLAYER_1",
+            "true_label": "8_P",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9944948538582368,
+            "confidence_min": 0.9880308508872986,
+            "confidence_max": 0.9968000650405884,
+            "confidence_std": 0.0012225946296739998,
+            "prediction_frequency": {
+                "8_P": 617
+            }
+        },
+        {
+            "zone": "PLAYER_1",
+            "true_label": "6_P",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9982576353816585,
+            "confidence_min": 0.9922324419021606,
+            "confidence_max": 0.9993820190429688,
+            "confidence_std": 0.0007970215480085934,
+            "prediction_frequency": {
+                "6_P": 617
+            }
+        },
+        {
+            "zone": "DEALER",
+            "true_label": "J_C",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9982545378722093,
+            "confidence_min": 0.995559811592102,
+            "confidence_max": 0.9993820190429688,
+            "confidence_std": 0.0005480888369171095,
+            "prediction_frequency": {
+                "J_C": 617
+            }
+        },
+        {
+            "zone": "DEALER",
+            "true_label": "K_P",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9999508191159711,
+            "confidence_min": 0.999915361404419,
+            "confidence_max": 0.9999701976776123,
+            "confidence_std": 9.164524141470071e-06,
+            "prediction_frequency": {
+                "K_P": 617
+            }
+        },
+        {
+            "zone": "DEALER",
+            "true_label": "9_P",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.999916151721435,
+            "confidence_min": 0.9998263716697693,
+            "confidence_max": 0.9999679327011108,
+            "confidence_std": 2.51162053408703e-05,
+            "prediction_frequency": {
+                "9_P": 617
+            }
+        },
+        {
+            "zone": "DEALER",
+            "true_label": "8_T",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.9981626810285609,
+            "confidence_min": 0.9941335320472717,
+            "confidence_max": 0.9993890523910522,
+            "confidence_std": 0.0006801018735323248,
+            "prediction_frequency": {
+                "8_T": 617
+            }
+        },
+        {
+            "zone": "DEALER",
+            "true_label": "9_T",
+            "frames": 617,
+            "correct": 617,
+            "wrong": 0,
+            "missing": 0,
+            "temporal_accuracy": 1.0,
+            "detection_rate": 1.0,
+            "classification_accuracy": 1.0,
+            "label_changes": 0,
+            "valid_transitions": 616,
+            "confidence_mean": 0.999243366273914,
+            "confidence_min": 0.9984682202339172,
+            "confidence_max": 0.9997323155403137,
+            "confidence_std": 0.0001902447083746891,
+            "prediction_frequency": {
+                "9_T": 617
+            }
+        }
+    ]
+}

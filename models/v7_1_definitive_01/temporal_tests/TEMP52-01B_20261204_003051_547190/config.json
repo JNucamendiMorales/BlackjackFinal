@@ -1,0 +1,190 @@
+{
+    "test_id": "TEMP52-01B",
+    "environment": "HOME",
+    "lighting": 2,
+    "lighting_detail": "F1+F2",
+    "calibration_file": "game_zones_hd_school_v3.json",
+    "calibration_sha256": "7111d3e8960ce1c7312d6a6bb29b0b5adeef778b090b5ae69797478c11c1bccd",
+    "zones": {
+        "PLAYER_1": [
+            819,
+            8,
+            1265,
+            441
+        ],
+        "PLAYER_2": [
+            521,
+            8,
+            807,
+            442
+        ],
+        "PLAYER_3": [
+            5,
+            6,
+            512,
+            441
+        ],
+        "DEALER": [
+            7,
+            451,
+            1267,
+            705
+        ]
+    },
+    "player_detector": "detect_player_indices_v7_1",
+    "dealer_detector": "detect_dealer_cards_estable",
+    "max_player_cards": 4,
+    "max_dealer_cards": 5,
+    "dealing_direction": "bottom_left_to_top_right",
+    "dealer_direction": "left_to_right",
+    "model_classes": 52,
+    "model_parameters": 235588,
+    "platform": "Linux",
+    "diagnostic_script_sha256": "7879bf73be983c0aea5df95a74457ae6494b4184352dfa0c9f1a5bdef5a0e390",
+    "integration_script_sha256": "1595f5093394c7b46f919643b1773ae8540e16b442203d8149b5ce273e992416",
+    "height_cm": 50.0,
+    "duration_seconds": 30.0,
+    "max_distance_px": 15.0,
+    "cpu_threads": 4,
+    "resolution": [
+        1280,
+        720
+    ],
+    "expected_cards": {
+        "PLAYER_3": [
+            "4_C",
+            "5_D",
+            "J_T",
+            "K_T"
+        ],
+        "PLAYER_2": [
+            "3_C",
+            "5_C",
+            "3_T",
+            "5_T"
+        ],
+        "PLAYER_1": [
+            "8_D",
+            "6_D",
+            "8_P",
+            "6_P"
+        ],
+        "DEALER": [
+            "J_C",
+            "K_P",
+            "9_P",
+            "8_T",
+            "9_T"
+        ]
+    },
+    "model_epoch": 94,
+    "model_path": "/home/nuca/BlackjackPrototype/models/v7_1_definitive_01/inference_model.pth",
+    "model_sha256": "fba20e543c012d270f1a4e6de83dd2c76c3b878a99d08c8f948c7761626026c5",
+    "temporal_filter": false,
+    "confidence_rejection": false,
+    "references": [
+        {
+            "zone": "PLAYER_3",
+            "label": "4_C",
+            "x": 260,
+            "y": 310
+        },
+        {
+            "zone": "PLAYER_3",
+            "label": "5_D",
+            "x": 311,
+            "y": 252
+        },
+        {
+            "zone": "PLAYER_3",
+            "label": "J_T",
+            "x": 363,
+            "y": 201
+        },
+        {
+            "zone": "PLAYER_3",
+            "label": "K_T",
+            "x": 415,
+            "y": 154
+        },
+        {
+            "zone": "PLAYER_2",
+            "label": "3_C",
+            "x": 547,
+            "y": 299
+        },
+        {
+            "zone": "PLAYER_2",
+            "label": "5_C",
+            "x": 588,
+            "y": 244
+        },
+        {
+            "zone": "PLAYER_2",
+            "label": "3_T",
+            "x": 625,
+            "y": 193
+        },
+        {
+            "zone": "PLAYER_2",
+            "label": "5_T",
+            "x": 658,
+            "y": 145
+        },
+        {
+            "zone": "PLAYER_1",
+            "label": "8_D",
+            "x": 827,
+            "y": 294
+        },
+        {
+            "zone": "PLAYER_1",
+            "label": "6_D",
+            "x": 856,
+            "y": 237
+        },
+        {
+            "zone": "PLAYER_1",
+            "label": "8_P",
+            "x": 881,
+            "y": 188
+        },
+        {
+            "zone": "PLAYER_1",
+            "label": "6_P",
+            "x": 908,
+            "y": 141
+        },
+        {
+            "zone": "DEALER",
+            "label": "J_C",
+            "x": 232,
+            "y": 514
+        },
+        {
+            "zone": "DEALER",
+            "label": "K_P",
+            "x": 416,
+            "y": 506
+        },
+        {
+            "zone": "DEALER",
+            "label": "9_P",
+            "x": 624,
+            "y": 499
+        },
+        {
+            "zone": "DEALER",
+            "label": "8_T",
+            "x": 836,
+            "y": 514
+        },
+        {
+            "zone": "DEALER",
+            "label": "9_T",
+            "x": 1045,
+            "y": 490
+        }
+    ],
+    "timestamp": "20261204_003051_547190"
+}

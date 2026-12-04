@@ -1,0 +1,1505 @@
+{
+    "experiment": "v7_1_definitive_01",
+    "architecture": "CardCNNv7",
+    "checkpoint_epoch": 94,
+    "classes": [
+        "10_C",
+        "10_D",
+        "10_P",
+        "10_T",
+        "2_C",
+        "2_D",
+        "2_P",
+        "2_T",
+        "3_C",
+        "3_D",
+        "3_P",
+        "3_T",
+        "4_C",
+        "4_D",
+        "4_P",
+        "4_T",
+        "5_C",
+        "5_D",
+        "5_P",
+        "5_T",
+        "6_C",
+        "6_D",
+        "6_P",
+        "6_T",
+        "7_C",
+        "7_D",
+        "7_P",
+        "7_T",
+        "8_C",
+        "8_D",
+        "8_P",
+        "8_T",
+        "9_C",
+        "9_D",
+        "9_P",
+        "9_T",
+        "A_C",
+        "A_D",
+        "A_P",
+        "A_T",
+        "J_C",
+        "J_D",
+        "J_P",
+        "J_T",
+        "K_C",
+        "K_D",
+        "K_P",
+        "K_T",
+        "Q_C",
+        "Q_D",
+        "Q_P",
+        "Q_T"
+    ],
+    "parameters": 235588,
+    "hashes": {
+        "checkpoint": "4cb83e449ffd3a3ff042ab7083698e456bdd3dd0f3f67a28849d06949f919587",
+        "manifest": "c1d29346cf150591cae884bf59ed9e51fa90c46ee74d0a9c4d89bfdb80ad1420",
+        "split": "7cc4ad2a4630eb2c822d3a753c6df9f6119e5a9104b3c43f0eaca4c6ef210180"
+    },
+    "augmentation": false,
+    "test_evaluated": true,
+    "results": {
+        "train": {
+            "images": 1035,
+            "correct": 1035,
+            "errors": 0,
+            "accuracy": 1.0,
+            "loss": 0.0052592239158165055,
+            "top3_accuracy": 1.0,
+            "rank_accuracy": 1.0,
+            "suit_accuracy": 1.0,
+            "blackjack_value_accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0,
+            "mean_confidence_correct": 0.9948284537319976,
+            "mean_confidence_errors": null,
+            "by_zone": {
+                "DEALER": {
+                    "total": 233,
+                    "correct": 233,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1": {
+                    "total": 269,
+                    "correct": 269,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2": {
+                    "total": 266,
+                    "correct": 266,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3": {
+                    "total": 267,
+                    "correct": 267,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_lighting": {
+                "1": {
+                    "total": 303,
+                    "correct": 303,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "2": {
+                    "total": 525,
+                    "correct": 525,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "3": {
+                    "total": 207,
+                    "correct": 207,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_zone_and_hand_size": {
+                "DEALER | 1": {
+                    "total": 5,
+                    "correct": 5,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 42,
+                    "correct": 42,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 42,
+                    "correct": 42,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 4": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 5": {
+                    "total": 120,
+                    "correct": 120,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 8,
+                    "correct": 8,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 42,
+                    "correct": 42,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 51,
+                    "correct": 51,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 4": {
+                    "total": 168,
+                    "correct": 168,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 9,
+                    "correct": 9,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 36,
+                    "correct": 36,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 69,
+                    "correct": 69,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 4": {
+                    "total": 152,
+                    "correct": 152,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 10,
+                    "correct": 10,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 30,
+                    "correct": 30,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 75,
+                    "correct": 75,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 4": {
+                    "total": 152,
+                    "correct": 152,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_capture_block": {
+                "B01": {
+                    "total": 90,
+                    "correct": 90,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B02": {
+                    "total": 90,
+                    "correct": 90,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B03": {
+                    "total": 91,
+                    "correct": 91,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B04": {
+                    "total": 26,
+                    "correct": 26,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B05": {
+                    "total": 25,
+                    "correct": 25,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B06": {
+                    "total": 100,
+                    "correct": 100,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B08": {
+                    "total": 220,
+                    "correct": 220,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B09": {
+                    "total": 94,
+                    "correct": 94,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B11": {
+                    "total": 299,
+                    "correct": 299,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_detector": {
+                "ESTABLE_MAX5": {
+                    "total": 233,
+                    "correct": 233,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "V7.0.2": {
+                    "total": 561,
+                    "correct": 561,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "V7.1": {
+                    "total": 241,
+                    "correct": 241,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_dealing_direction": {
+                "bottom_left_to_top_right": {
+                    "total": 241,
+                    "correct": 241,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "left_to_right": {
+                    "total": 233,
+                    "correct": 233,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "top_right_to_bottom_left": {
+                    "total": 561,
+                    "correct": 561,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_calibration": {
+                "game_zones_hd_home_v1.json": {
+                    "total": 736,
+                    "correct": 736,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "game_zones_hd_school_v3.json": {
+                    "total": 299,
+                    "correct": 299,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_lighting_detail": {
+                "F1": {
+                    "total": 96,
+                    "correct": 96,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "F1+F2": {
+                    "total": 101,
+                    "correct": 101,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "F1+F2+F3": {
+                    "total": 102,
+                    "correct": 102,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "Historico": {
+                    "total": 736,
+                    "correct": 736,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_normalized_position": {
+                "DEALER | 1": {
+                    "total": 48,
+                    "correct": 48,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 41,
+                    "correct": 41,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 51,
+                    "correct": 51,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 4": {
+                    "total": 37,
+                    "correct": 37,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 5": {
+                    "total": 56,
+                    "correct": 56,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 88,
+                    "correct": 88,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 80,
+                    "correct": 80,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 59,
+                    "correct": 59,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 4": {
+                    "total": 42,
+                    "correct": 42,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 88,
+                    "correct": 88,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 79,
+                    "correct": 79,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 61,
+                    "correct": 61,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 4": {
+                    "total": 38,
+                    "correct": 38,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 88,
+                    "correct": 88,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 78,
+                    "correct": 78,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 63,
+                    "correct": 63,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 4": {
+                    "total": 38,
+                    "correct": 38,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_class_group": {
+                "NEW_7": {
+                    "total": 139,
+                    "correct": 139,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PREVIOUS_45": {
+                    "total": 896,
+                    "correct": 896,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_zone_and_lighting": {
+                "DEALER | 1": {
+                    "total": 62,
+                    "correct": 62,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 128,
+                    "correct": 128,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 43,
+                    "correct": 43,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 81,
+                    "correct": 81,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 133,
+                    "correct": 133,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 55,
+                    "correct": 55,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 81,
+                    "correct": 81,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 133,
+                    "correct": 133,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 52,
+                    "correct": 52,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 79,
+                    "correct": 79,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 131,
+                    "correct": 131,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 57,
+                    "correct": 57,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "min_confidence_correct": 0.8923869729042053,
+            "max_confidence_errors": null,
+            "mean_confidence_margin": 0.9910153121188067,
+            "elapsed_seconds": 1.1341387960001157
+        },
+        "val": {
+            "images": 234,
+            "correct": 234,
+            "errors": 0,
+            "accuracy": 1.0,
+            "loss": 0.0050039966710102865,
+            "top3_accuracy": 1.0,
+            "rank_accuracy": 1.0,
+            "suit_accuracy": 1.0,
+            "blackjack_value_accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0,
+            "mean_confidence_correct": 0.9950638421070881,
+            "mean_confidence_errors": null,
+            "by_zone": {
+                "DEALER": {
+                    "total": 39,
+                    "correct": 39,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1": {
+                    "total": 62,
+                    "correct": 62,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2": {
+                    "total": 65,
+                    "correct": 65,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3": {
+                    "total": 68,
+                    "correct": 68,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_lighting": {
+                "1": {
+                    "total": 89,
+                    "correct": 89,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "2": {
+                    "total": 102,
+                    "correct": 102,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "3": {
+                    "total": 43,
+                    "correct": 43,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_zone_and_hand_size": {
+                "DEALER | 1": {
+                    "total": 1,
+                    "correct": 1,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 14,
+                    "correct": 14,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 4": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 3,
+                    "correct": 3,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 20,
+                    "correct": 20,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 27,
+                    "correct": 27,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 4": {
+                    "total": 12,
+                    "correct": 12,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 4,
+                    "correct": 4,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 14,
+                    "correct": 14,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 27,
+                    "correct": 27,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 4": {
+                    "total": 20,
+                    "correct": 20,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 2,
+                    "correct": 2,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 18,
+                    "correct": 18,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 4": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_capture_block": {
+                "B10": {
+                    "total": 145,
+                    "correct": 145,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B12": {
+                    "total": 89,
+                    "correct": 89,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_detector": {
+                "ESTABLE_MAX5": {
+                    "total": 39,
+                    "correct": 39,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "V7.0.2": {
+                    "total": 121,
+                    "correct": 121,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "V7.1": {
+                    "total": 74,
+                    "correct": 74,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_dealing_direction": {
+                "bottom_left_to_top_right": {
+                    "total": 74,
+                    "correct": 74,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "left_to_right": {
+                    "total": 39,
+                    "correct": 39,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "top_right_to_bottom_left": {
+                    "total": 121,
+                    "correct": 121,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_calibration": {
+                "game_zones_hd_home_v1.json": {
+                    "total": 145,
+                    "correct": 145,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "game_zones_hd_school_v3.json": {
+                    "total": 89,
+                    "correct": 89,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_lighting_detail": {
+                "F2": {
+                    "total": 89,
+                    "correct": 89,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "Historico": {
+                    "total": 145,
+                    "correct": 145,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_normalized_position": {
+                "DEALER | 1": {
+                    "total": 5,
+                    "correct": 5,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 7,
+                    "correct": 7,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 11,
+                    "correct": 11,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 4": {
+                    "total": 6,
+                    "correct": 6,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 5": {
+                    "total": 10,
+                    "correct": 10,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 25,
+                    "correct": 25,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 22,
+                    "correct": 22,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 12,
+                    "correct": 12,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 4": {
+                    "total": 3,
+                    "correct": 3,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 25,
+                    "correct": 25,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 21,
+                    "correct": 21,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 14,
+                    "correct": 14,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 4": {
+                    "total": 5,
+                    "correct": 5,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 25,
+                    "correct": 25,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 23,
+                    "correct": 23,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 14,
+                    "correct": 14,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 4": {
+                    "total": 6,
+                    "correct": 6,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_class_group": {
+                "NEW_7": {
+                    "total": 12,
+                    "correct": 12,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PREVIOUS_45": {
+                    "total": 222,
+                    "correct": 222,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_zone_and_lighting": {
+                "DEALER | 1": {
+                    "total": 15,
+                    "correct": 15,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 20,
+                    "correct": 20,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 4,
+                    "correct": 4,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 23,
+                    "correct": 23,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 26,
+                    "correct": 26,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 13,
+                    "correct": 13,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 25,
+                    "correct": 25,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 26,
+                    "correct": 26,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 14,
+                    "correct": 14,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 26,
+                    "correct": 26,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 30,
+                    "correct": 30,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 12,
+                    "correct": 12,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "min_confidence_correct": 0.9270450472831726,
+            "max_confidence_errors": null,
+            "mean_confidence_margin": 0.9912680176078764,
+            "elapsed_seconds": 0.28230294400054845,
+            "validation_without_known_similar": {
+                "images": 233,
+                "correct": 233,
+                "errors": 0,
+                "accuracy": 1.0,
+                "loss": 0.005025286689243625,
+                "excluded_sample": {
+                    "split": "val",
+                    "image_path": "dataset/training_v7_hd/images/20261203_014647_271577_6c97f2e3d6f0_PLAYER_2_1_J_C.png",
+                    "session_id": "6a41cc259afa",
+                    "capture_id": "20261203_014647_271577_6c97f2e3d6f0",
+                    "capture_block": "B12",
+                    "zone": "PLAYER_2",
+                    "lighting": "1",
+                    "hand_size": "3",
+                    "true_label": "J_C",
+                    "predicted_label": "J_C",
+                    "confidence": 0.9999566078186035,
+                    "true_class_probability": 0.9999566078186035,
+                    "top2_label": "J_D",
+                    "top2_confidence": 2.6711968530435115e-05,
+                    "top3_label": "4_C",
+                    "top3_confidence": 1.5642144717276096e-05,
+                    "correct": 1,
+                    "top3_correct": 1,
+                    "rank_correct": 1,
+                    "suit_correct": 1,
+                    "blackjack_value_correct": 1,
+                    "detector_version": "V7.1",
+                    "dealing_direction": "bottom_left_to_top_right",
+                    "calibration_file": "game_zones_hd_school_v3.json",
+                    "normalized_position": "1",
+                    "lighting_detail": "F2",
+                    "spatial_position": "",
+                    "index_number": "1",
+                    "detection_method": "Otsu_contorno",
+                    "width": "32",
+                    "height": "55",
+                    "class_group": "NEW_7",
+                    "confidence_margin": 0.9999299049377441,
+                    "known_similar_val_sample": 1,
+                    "sample_loss": 4.339123915997334e-05
+                }
+            }
+        },
+        "test": {
+            "images": 291,
+            "correct": 291,
+            "errors": 0,
+            "accuracy": 1.0,
+            "loss": 0.006593779542345771,
+            "top3_accuracy": 1.0,
+            "rank_accuracy": 1.0,
+            "suit_accuracy": 1.0,
+            "blackjack_value_accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0,
+            "mean_confidence_correct": 0.9936421427530112,
+            "mean_confidence_errors": null,
+            "by_zone": {
+                "DEALER": {
+                    "total": 40,
+                    "correct": 40,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1": {
+                    "total": 85,
+                    "correct": 85,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2": {
+                    "total": 85,
+                    "correct": 85,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3": {
+                    "total": 81,
+                    "correct": 81,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_lighting": {
+                "1": {
+                    "total": 127,
+                    "correct": 127,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "2": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "3": {
+                    "total": 140,
+                    "correct": 140,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_zone_and_hand_size": {
+                "DEALER | 1": {
+                    "total": 2,
+                    "correct": 2,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 14,
+                    "correct": 14,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 6,
+                    "correct": 6,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 4": {
+                    "total": 8,
+                    "correct": 8,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 5": {
+                    "total": 10,
+                    "correct": 10,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 3,
+                    "correct": 3,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 22,
+                    "correct": 22,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 4": {
+                    "total": 36,
+                    "correct": 36,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 2,
+                    "correct": 2,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 20,
+                    "correct": 20,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 27,
+                    "correct": 27,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 4": {
+                    "total": 36,
+                    "correct": 36,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 4,
+                    "correct": 4,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 16,
+                    "correct": 16,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 33,
+                    "correct": 33,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 4": {
+                    "total": 28,
+                    "correct": 28,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_capture_block": {
+                "B07": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "B13": {
+                    "total": 267,
+                    "correct": 267,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_detector": {
+                "ESTABLE_MAX5": {
+                    "total": 40,
+                    "correct": 40,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "V7.0.2": {
+                    "total": 21,
+                    "correct": 21,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "V7.1": {
+                    "total": 230,
+                    "correct": 230,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_dealing_direction": {
+                "bottom_left_to_top_right": {
+                    "total": 230,
+                    "correct": 230,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "left_to_right": {
+                    "total": 40,
+                    "correct": 40,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "top_right_to_bottom_left": {
+                    "total": 21,
+                    "correct": 21,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_calibration": {
+                "game_zones_hd_home_v1.json": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "game_zones_hd_school_v3.json": {
+                    "total": 267,
+                    "correct": 267,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_lighting_detail": {
+                "F1": {
+                    "total": 46,
+                    "correct": 46,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "F1+AMBIENT": {
+                    "total": 53,
+                    "correct": 53,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "F1+F2+F3": {
+                    "total": 140,
+                    "correct": 140,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "F2": {
+                    "total": 28,
+                    "correct": 28,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "Historico": {
+                    "total": 24,
+                    "correct": 24,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_normalized_position": {
+                "DEALER | 1": {
+                    "total": 7,
+                    "correct": 7,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 12,
+                    "correct": 12,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 5,
+                    "correct": 5,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 4": {
+                    "total": 8,
+                    "correct": 8,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 5": {
+                    "total": 8,
+                    "correct": 8,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 31,
+                    "correct": 31,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 28,
+                    "correct": 28,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 17,
+                    "correct": 17,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 4": {
+                    "total": 9,
+                    "correct": 9,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 30,
+                    "correct": 30,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 28,
+                    "correct": 28,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 18,
+                    "correct": 18,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 4": {
+                    "total": 9,
+                    "correct": 9,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 30,
+                    "correct": 30,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 26,
+                    "correct": 26,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 18,
+                    "correct": 18,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 4": {
+                    "total": 7,
+                    "correct": 7,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_class_group": {
+                "NEW_7": {
+                    "total": 59,
+                    "correct": 59,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PREVIOUS_45": {
+                    "total": 232,
+                    "correct": 232,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "by_zone_and_lighting": {
+                "DEALER | 1": {
+                    "total": 18,
+                    "correct": 18,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 2": {
+                    "total": 3,
+                    "correct": 3,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "DEALER | 3": {
+                    "total": 19,
+                    "correct": 19,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 1": {
+                    "total": 37,
+                    "correct": 37,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 2": {
+                    "total": 7,
+                    "correct": 7,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_1 | 3": {
+                    "total": 41,
+                    "correct": 41,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 1": {
+                    "total": 38,
+                    "correct": 38,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 2": {
+                    "total": 8,
+                    "correct": 8,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_2 | 3": {
+                    "total": 39,
+                    "correct": 39,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 1": {
+                    "total": 34,
+                    "correct": 34,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 2": {
+                    "total": 6,
+                    "correct": 6,
+                    "errors": 0,
+                    "accuracy": 1.0
+                },
+                "PLAYER_3 | 3": {
+                    "total": 41,
+                    "correct": 41,
+                    "errors": 0,
+                    "accuracy": 1.0
+                }
+            },
+            "min_confidence_correct": 0.7700242400169373,
+            "max_confidence_errors": null,
+            "mean_confidence_margin": 0.9885641369213354,
+            "elapsed_seconds": 0.30685000300036336
+        }
+    }
+}

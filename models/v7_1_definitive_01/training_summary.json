@@ -1,0 +1,13 @@
+{
+    "experiment": "v7_1_definitive_01",
+    "epochs_completed": 100,
+    "best_epoch": 94,
+    "best_validation_accuracy": 1.0,
+    "best_validation_loss": 0.005003996663050264,
+    "elapsed_seconds": 282.4320488579997,
+    "stopped_early": false,
+    "interrupted": false,
+    "best_model": "best_model.pth",
+    "test_evaluated": false,
+    "finished_at": "2026-12-03T16:02:57.952718"
+}

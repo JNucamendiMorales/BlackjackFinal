@@ -280,8 +280,8 @@ referencia de Prolog no impone la decisión matemática.
 El contexto público se captura antes del análisis; se comprueba su
 vigencia y la coherencia de puntuaciones, acciones, escenarios y
 probabilidades. Las cachés matemáticas se liberan después de cada
-consulta. La generación de justificaciones dinámicas para el jugador
-queda pendiente de GAME-08.
+consulta. La generación de recomendaciones y justificaciones
+dinámicas se implementa mediante los componentes de HITO-03.
 
 ### Validación y rendimiento
 
@@ -312,6 +312,169 @@ no demuestran ausencia absoluta de fugas ni garantizan victorias.
 
 El sistema inteligente requiere Python 3.12 y SWI-Prolog disponible
 como `swipl` en PATH; no requiere paquetes Python externos adicionales.
+
+## Sistema de recomendaciones y justificaciones (HITO-03)
+
+GAME-08 transforma el análisis matemático y simbólico en recomendaciones
+contextualizadas para el jugador activo, sin modificar el estado oficial
+del juego ni ejecutar automáticamente sus decisiones.
+
+| Archivo en `src/expert/` | Responsabilidad |
+|---|---|
+| `recommendation_engine.py` | Construcción de recomendaciones, comparaciones y escenarios |
+| `explanation_engine.py` | Generación determinista de explicaciones contextualizadas |
+
+### Flujo de procesamiento
+
+    GameEngine
+        -> IntelligentEngine
+        -> RecommendationEngine
+        -> ExplanationEngine
+
+RecommendationEngine reutiliza los resultados matemáticos y simbólicos
+del sistema inteligente, revalida su coherencia y verifica la vigencia
+del contexto antes y después de construir una recomendación actual.
+
+No vuelve a ejecutar Prolog ni recalcula las distribuciones
+recursivas del motor de valor esperado.
+
+### Información de la recomendación
+
+- Jugador activo, ronda, cartas públicas y puntuación.
+- Evaluaciones de pedir y plantarse.
+- Probabilidades finales de victoria, derrota y empate.
+- Valores esperados y diferencias entre acciones.
+- Probabilidad inmediata de superar 21.
+- Probabilidad de alcanzar exactamente 21.
+- Escenarios individuales por rango de carta.
+- Rangos disponibles y agotados.
+- Comparación con la estrategia de referencia de Prolog.
+
+Las recomendaciones utilizan estructuras inmutables y permiten
+exportar sus datos mediante as_dict().
+
+### Explicaciones dinámicas
+
+| Nivel | Propósito |
+|---|---|
+| Breve | Comunicación rápida y futura reproducción de audio |
+| Normal | Presentación contextual para el jugador |
+| Detallada | Consulta de probabilidades, escenarios y fundamentos |
+
+Las explicaciones se generan mediante plantillas deterministas,
+sin APIs externas, modelos generativos ni modelos preentrenados.
+
+Los códigos de razonamiento permiten identificar las condiciones
+matemáticas y contextuales asociadas a cada recomendación.
+
+### Decisión y clasificación de riesgos
+
+La acción recomendada maximiza el valor esperado de una recompensa
+no monetaria: +1 por victoria, -1 por derrota y 0 por empate.
+
+No necesariamente maximiza la probabilidad individual de victoria.
+
+Los empates dentro de una tolerancia de 1e-12 favorecen plantarse.
+
+Una diferencia absoluta de valor esperado superior a 1e-12 y menor
+o igual a 0.01 se describe como una ventaja marginal.
+
+| Clasificación | Probabilidad inmediata de exceso |
+|---|---|
+| Sin riesgo inmediato | 0% |
+| Bajo | Mayor a 0% y menor a 25% |
+| Moderado | 25% a menos de 50% |
+| Alto | 50% a menos de 75% |
+| Muy alto | 75% a menos de 100% |
+| Exceso inevitable | 100% |
+
+Los umbrales son descriptivos y no modifican la decisión matemática.
+
+Las acciones no disponibles se representan mediante None,
+no mediante probabilidades iguales a cero.
+
+### Adaptación a la memoria de la baraja
+
+Las recomendaciones consideran las cartas públicas consumidas
+por todos los participantes y durante las rondas anteriores.
+
+En una sesión controlada se agotaron los cuatro ases.
+Para una mano de 20 puntos, pedir pasó a representar un exceso
+inmediato inevitable.
+
+También se verificó que las probabilidades originales se recuperan
+después de confirmar el barajado y repetir la composición pública
+del reparto inicial.
+
+La identidad privada de la carta oculta del dealer no interviene
+en las recomendaciones ni en las explicaciones.
+
+### Validación de GAME-08
+
+Resultados obtenidos en BlackjackPrototype el 5 de diciembre de 2026.
+
+| Indicador | Resultado |
+|---|---:|
+| Grupos de validación de desarrollo | 89/89 |
+| Pruebas permanentes en BlackjackPrototype | 12/12 |
+| Tiempo de pruebas permanentes en origen | 3.999 s |
+| Pruebas permanentes en BlackjackFinal | 12/12 |
+| Tiempo de pruebas permanentes en destino | 3.957 s |
+| Contextos diferentes del benchmark | 20 |
+| Consultas integrales medidas | 100/100 |
+| Objetivos de rendimiento cumplidos | 4/4 |
+| Consultas inferiores a 500 ms | 100/100 |
+
+Los grupos de validación incluyen pruebas reproducidas y regresiones;
+no representan 101 escenarios independientes.
+
+### Rendimiento integral
+
+Mediciones obtenidas en HOME, Ubuntu 24.04, Python 3.12.3,
+arquitectura x86_64 y SWI-Prolog.
+
+Todos los tiempos están expresados en milisegundos.
+
+| Componente | Media | Mediana | P95 | Máximo |
+|---|---:|---:|---:|---:|
+| IntelligentEngine | 118.2186 | 96.6879 | 243.0697 | 280.2254 |
+| RecommendationEngine | 1.1570 | 1.1251 | 1.3024 | 1.3807 |
+| ExplanationEngine | 0.0582 | 0.0578 | 0.0650 | 0.0752 |
+| Sistema integral | 119.4338 | 97.8865 | 244.2620 | 281.4828 |
+
+Los componentes de recomendación y explicación representaron
+conjuntamente el 1.0174% del tiempo total observado.
+
+Las mediciones no incluyen la cámara, CNN52, interfaz gráfica,
+lector NFC, ESP32 ni reproducción de audio.
+
+La documentación técnica ampliada se conserva en BlackjackPrototype,
+en `docs/GAME-08_RECOMMENDATIONS.md`.
+
+### Validación integral en destino
+
+HITO-03 fue validado en BlackjackFinal el 5 de diciembre de 2026,
+utilizando su propio entorno virtual, Ubuntu 24.04,
+Python 3.12.3 y SWI-Prolog 9.0.4.
+
+| Suite | Resultado | Tiempo |
+|---|---|---:|
+| GAME-04: motor central | 600 sesiones, 3000 rondas y 6000 resultados correctos | 11.126 s |
+| GAME-07: sistema inteligente | 6/6 pruebas permanentes | 1.782 s |
+| GAME-08: recomendaciones y explicaciones | 12/12 pruebas permanentes | 3.957 s |
+
+Las tres suites finalizaron correctamente.
+
+Los contadores funcionales de GAME-04 coincidieron con la
+validación original. No se detectaron regresiones en los
+escenarios evaluados de GAME-07 y GAME-08.
+
+La transferencia selectiva fue verificada mediante SHA256
+normalizado a LF. Los trece componentes anteriores comparados
+permanecieron idénticos entre origen y destino.
+
+Las pruebas se ejecutaron sin cámara, lector NFC físico,
+ESP32, interfaz gráfica ni reproducción de audio.
 
 ## Estructura
 
@@ -368,6 +531,18 @@ privacidad multijugador, cambios de contexto, rechazo de estados
 inválidos, detección de inconsistencias e importaciones locales.
 No requiere cámara, NFC ni ESP32.
 
+### Validación integral de recomendaciones
+
+Desde la raíz del repositorio, con Python 3.12 y SWI-Prolog en PATH:
+
+    python tests/test_recommendation_integration.py
+
+Contiene 12 pruebas permanentes de decisiones matemáticas,
+escenarios por rango, privacidad, coherencia, contextos obsoletos,
+explicaciones, consumo acumulado, multijugador y barajado.
+
+No requiere cámara, NFC, ESP32 ni dependencias adicionales de Python.
+
 ### Reconocimiento integrado de cartas
 
     python src/vision/test_recognition_all_zones_v7_1_52.py
@@ -410,6 +585,9 @@ El repositorio conserva:
 - Evidencia documentada de integridad SHA256.
 - Sistema experto Prolog V2 y motores matemáticos validados.
 - Prueba permanente del sistema inteligente y resultados de rendimiento.
+- Sistema de recomendaciones y justificaciones contextualizadas.
+- Doce pruebas permanentes de regresión de GAME-08.
+- Evidencia de rendimiento integral de 100 consultas.
 
 ## Estado del desarrollo
 
@@ -430,7 +608,7 @@ El repositorio conserva:
 - [x] Actualización del sistema experto Prolog.
 - [x] Motor probabilístico y cálculo de valor esperado.
 - [x] Integración y validación del sistema inteligente.
-- [ ] Recomendaciones con justificaciones dinámicas.
+- [x] Recomendaciones con justificaciones dinámicas.
 - [ ] Integración del reconocimiento CNN52 con el motor.
 - [ ] Interfaz gráfica definitiva.
 - [ ] Integración del lector NFC.
@@ -457,7 +635,13 @@ El repositorio conserva:
 - El modelo individual no anticipa las decisiones futuras de otros
   jugadores ni sus efectos sobre la composición de la baraja.
 - La validación matemática no garantiza victorias ni demuestra una
-  ventaja estadística general; falta evaluar las justificaciones dinámicas.
+  ventaja estadística general.
+- Las explicaciones dinámicas han sido validadas funcionalmente,
+  pero todavía no mediante interacción física con usuarios.
+- Los controles de coherencia no garantizan autenticidad absoluta
+  ante modificaciones coordinadas de los datos.
+- Los umbrales descriptivos de riesgo y ventaja marginal son criterios
+  de presentación, no cambios en las reglas matemáticas.
 - Falta medir el rendimiento con todos los componentes activos.
 - La detección de contextos obsoletos no sustituye la sincronización
   necesaria en una futura arquitectura concurrente.
@@ -505,6 +689,7 @@ virtuales no forman parte de las transferencias definitivas.
 | VISIÓN | CNN52 definitiva y evidencia académica | Completado |
 | HITO-01 | Motor central y validación integral | Completado en destino |
 | HITO-02 | Sistema inteligente y prueba permanente | Validado en destino |
+| HITO-03 | Recomendaciones y justificaciones dinámicas | Validado en destino |
 
 Origen de HITO-02 (BlackjackPrototype):
 
@@ -518,6 +703,25 @@ SHA256 normalizado a LF de `src/expert/ev_engine_v3.py`:
 
     86b6c09da981739266e3026dc78670806c38f0ce49063795fe3cd226a6f1d3a3
 
+Origen de HITO-03 (BlackjackPrototype):
+
+    0770e6c9fb8a35d54f014d25f56a73c5b7beba2a
+
+SHA256 normalizado a LF de `src/expert/recommendation_engine.py`:
+
+    5b59ee5c0d4c952aaf89510ec5dd718b3cbd9e8862e01fb3698186e545dcd388
+
+SHA256 normalizado a LF de `src/expert/explanation_engine.py`:
+
+    8b029e622e4f31e661967dbae79e7728c38b31dcad07b79960f434e89283d2f7
+
+SHA256 normalizado a LF de `tests/test_recommendation_integration.py`:
+
+    aaae13af017abca3ead66c1f4d09f98c917bf35434176d98a13cb66eb04570e5
+
+La transferencia HITO-03 incorpora tres archivos nuevos,
+2236 líneas y 62525 bytes normalizados a LF.
+
 El controlador de teclado está validado en BlackjackPrototype y queda
-pendiente de transferencia. Las próximas etapas incluyen las
-justificaciones dinámicas y la integración de visión, interfaz y hardware.
+pendiente de transferencia. Las próximas etapas incluyen la integración
+del reconocimiento CNN52, la interfaz gráfica y el hardware.

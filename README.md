@@ -181,7 +181,7 @@ como `??` hasta su revelación.
 Revelar una carta modifica el conocimiento público de la baraja,
 pero no vuelve a descontar una carta físicamente utilizada.
 
-El futuro sistema experto utilizará información pública,
+El sistema experto V2 utiliza información pública,
 sin recibir la identidad privada de la carta oculta.
 
 La modalidad NFC ha sido validada mediante eventos simulados.
@@ -228,7 +228,7 @@ Todos los contadores funcionales coincidieron.
 Las decisiones de los jugadores durante esta validación fueron
 variadas mediante un generador pseudoaleatorio.
 
-Estos resultados no representan la efectividad del futuro
+Estos resultados no representan la efectividad del
 sistema experto ni de sus recomendaciones.
 
 ### Integridad del motor validado
@@ -246,6 +246,72 @@ con un tamaño total de 70172 bytes.
 La validación confirma el funcionamiento del núcleo en los
 escenarios evaluados. No constituye una prueba exhaustiva
 de todas las partidas posibles ni una validación del hardware.
+
+## Sistema inteligente (HITO-02)
+
+El sistema integra razonamiento simbólico y evaluación matemática sin
+APIs externas ni modelos preentrenados. Se analiza exclusivamente al
+jugador activo durante `PLAYER_TURN` y no se ejecutan acciones por él.
+
+| Archivo en `src/expert/` | Responsabilidad |
+|---|---|
+| `blackjack_rules_v2.pl` | Reglas, inferencias y escenarios por rango |
+| `expert_json_v2.pl` | Intercambio de resultados JSON |
+| `expert_bridge_v2.py` | Comunicación con SWI-Prolog |
+| `probability_engine_v2.py` | Probabilidades inmediatas por valor nominal |
+| `ev_engine_v3.py` | Distribuciones del dealer y evaluación recursiva de acciones |
+| `intelligent_engine.py` | Contexto público, integración y validación de coherencia |
+
+### Modelo de decisión
+
+Se utiliza una baraja única, sin reemplazo, con las reglas y límites
+físicos del prototipo. Las identidades desconocidas incluyen la carta
+oculta del dealer; su distribución se marginaliza sin consultar su
+identidad privada. El modelo supone un orden aleatorio uniforme de las
+cartas desconocidas. Se agrupan 10, J, Q y K para el cálculo matemático,
+mientras Prolog conserva los rangos individuales.
+
+La decisión maximiza el valor esperado de una recompensa no monetaria
+(+1 victoria, -1 derrota, 0 empate), no necesariamente la probabilidad
+de victoria. Se evalúan pedir y plantarse, considerando las decisiones
+posteriores del jugador y los límites de cartas. La estrategia de
+referencia de Prolog no impone la decisión matemática.
+
+El contexto público se captura antes del análisis; se comprueba su
+vigencia y la coherencia de puntuaciones, acciones, escenarios y
+probabilidades. Las cachés matemáticas se liberan después de cada
+consulta. La generación de justificaciones dinámicas para el jugador
+queda pendiente de GAME-08.
+
+### Validación y rendimiento
+
+Resultados obtenidos en BlackjackPrototype durante GAME-07, el 4 de
+diciembre de 2026, y verificados en destino con pruebas permanentes.
+
+| Indicador | Resultado |
+|---|---:|
+| Grupos de validación GAME-07 | 98 |
+| Sesiones simuladas de integración | 12 |
+| Rondas simuladas de integración | 72 |
+| Consultas integradas en esas sesiones | 194 |
+| Comparaciones de privacidad en GAME-07.8.5 | 30 |
+| Consultas del benchmark sin instrumentación de memoria | 68 |
+| Latencia media | 200.628 ms |
+| Mediana | 190.140 ms |
+| Percentil 95 | 288.969 ms |
+| Máximo observado en benchmark | 400.064 ms |
+| Pico adicional de asignaciones Python | 18.144 MiB |
+| Residual Python tras 12 consultas instrumentadas | 0.006 MiB |
+| Pruebas permanentes en BlackjackFinal | 6/6 |
+| Tiempo de pruebas permanentes en BlackjackFinal | 3.531 s |
+
+Las mediciones corresponden a Windows, Python 3.12.10 y SWI-Prolog 11.0.1.
+La memoria medida no incluye el proceso independiente de SWI-Prolog ni
+la CNN y otros dispositivos funcionando simultáneamente. Las pruebas
+no demuestran ausencia absoluta de fugas ni garantizan victorias.
+
+El sistema inteligente requiere Python 3.12 y SWI-Prolog disponible
+como `swipl` en PATH; no requiere paquetes Python externos adicionales.
 
 ## Estructura
 
@@ -291,6 +357,17 @@ Se requiere Python 3.12.
 La prueba ejecuta 600 sesiones y 3000 rondas completas
 sin requerir cámara, lector NFC, Prolog ni ESP32.
 
+### Validación integral del sistema inteligente
+
+Desde la raíz del repositorio, con Python 3.12 y SWI-Prolog en PATH:
+
+    python tests/test_intelligent_engine_integration.py
+
+La prueba utiliza unittest, casos matemáticos de referencia,
+privacidad multijugador, cambios de contexto, rechazo de estados
+inválidos, detección de inconsistencias e importaciones locales.
+No requiere cámara, NFC ni ESP32.
+
 ### Reconocimiento integrado de cartas
 
     python src/vision/test_recognition_all_zones_v7_1_52.py
@@ -331,6 +408,8 @@ El repositorio conserva:
 - Máquina de estados y eventos.
 - Prueba integral reproducible de 3000 rondas.
 - Evidencia documentada de integridad SHA256.
+- Sistema experto Prolog V2 y motores matemáticos validados.
+- Prueba permanente del sistema inteligente y resultados de rendimiento.
 
 ## Estado del desarrollo
 
@@ -348,8 +427,9 @@ El repositorio conserva:
 - [x] Validación integral del motor central.
 - [x] Transferencia selectiva del motor a BlackjackFinal.
 - [ ] Control mediante teclado.
-- [ ] Actualización del sistema experto Prolog.
-- [ ] Motor probabilístico y cálculo de valor esperado.
+- [x] Actualización del sistema experto Prolog.
+- [x] Motor probabilístico y cálculo de valor esperado.
+- [x] Integración y validación del sistema inteligente.
 - [ ] Recomendaciones con justificaciones dinámicas.
 - [ ] Integración del reconocimiento CNN52 con el motor.
 - [ ] Interfaz gráfica definitiva.
@@ -366,15 +446,21 @@ El repositorio conserva:
 - Posibles detecciones falsas con la mesa vacía.
 - La CNN actual no dispone de una clase para cartas boca abajo.
 - Validación pendiente del modelo definitivo en el salón.
-- Los módulos anteriores de NFC, probabilidades y Prolog
-  requieren adaptación a las reglas definitivas.
+- La integración NFC física requiere adaptación a las reglas definitivas.
+- Se conservan módulos antiguos por compatibilidad; el sistema inteligente
+  validado utiliza Prolog V2, Probability V2 y EV V3.
 - La validación NFC del motor corresponde a eventos simulados,
   no a pruebas con el lector físico.
 - La memoria de la baraja se conserva únicamente durante
   la ejecución del programa.
 - La mezcla física depende de la confirmación del operador.
-- La calidad de las recomendaciones inteligentes todavía
-  no ha sido evaluada.
+- El modelo individual no anticipa las decisiones futuras de otros
+  jugadores ni sus efectos sobre la composición de la baraja.
+- La validación matemática no garantiza victorias ni demuestra una
+  ventaja estadística general; falta evaluar las justificaciones dinámicas.
+- Falta medir el rendimiento con todos los componentes activos.
+- La detección de contextos obsoletos no sustituye la sincronización
+  necesaria en una futura arquitectura concurrente.
 - La función definitiva de la CNN52 dentro del flujo de
   confirmación de cartas permanece pendiente de decisión.
 
@@ -418,7 +504,20 @@ virtuales no forman parte de las transferencias definitivas.
 |---|---|---|
 | VISIÓN | CNN52 definitiva y evidencia académica | Completado |
 | HITO-01 | Motor central y validación integral | Completado en destino |
+| HITO-02 | Sistema inteligente y prueba permanente | Validado en destino |
 
-Las próximas etapas corresponden al control mediante teclado,
-el sistema experto Prolog, el motor probabilístico,
-las justificaciones dinámicas y la integración física.
+Origen de HITO-02 (BlackjackPrototype):
+
+    38b1077df1702d10fbe895100ef894073c61b441
+
+SHA256 normalizado a LF de `src/expert/intelligent_engine.py`:
+
+    aecc6dbf127a22f5fa7d2044f7601e711d74186082986be822e423bb0cfadc8d
+
+SHA256 normalizado a LF de `src/expert/ev_engine_v3.py`:
+
+    86b6c09da981739266e3026dc78670806c38f0ce49063795fe3cd226a6f1d3a3
+
+El controlador de teclado está validado en BlackjackPrototype y queda
+pendiente de transferencia. Las próximas etapas incluyen las
+justificaciones dinámicas y la integración de visión, interfaz y hardware.

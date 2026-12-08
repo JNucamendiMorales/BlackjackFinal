@@ -1,0 +1,903 @@
+[OK] Integridad de ambos modelos verificada.
+[OK] Archivos originales protegidos.
+======================================================================
+BLACKJACK21 V3 - SESION GESTUAL
+======================================================================
+[INTEGRIDAD] Archivos fuente protegidos: 185
+[OK] Region visible del dealer: 220 pixeles.
+[SESION] Esperando inicio.
+Cargando adaptador visual y CNN local...
+
+=================================================================
+CNN V8 EXPERIMENTAL ACTIVADA
+=================================================================
+Modelo: /home/nuca/BlackjackPrototype/models/v8_targeted_20261208_153542/inference_model.pth
+SHA256: 803f4aaee51faaed6e53e3030a8cb45f06c673560c5d832a76810845b2344dfe
+Clases: 52
+Parametros: 235588
+Epoca adicional: 29
+CNN V7.1: PROTEGIDA
+Umbrales oficiales: SIN CAMBIOS
+=================================================================
+
+Jugadores: 3
+Region dealer visible: (240, 441, 460, 712)
+Region dealer oculta: (460, 441, 1274, 712)
+Resolucion solicitada: 1280x720
+Confirmacion manual de cartas: DESACTIVADA
+Gestos: ACTIVADOS
+Panel inicial: A
+V: Alternar panel A/B
+Revelacion dealer: AUTOMATICA
+
+CONTROLES
+Q / ESC: Salir
+S: Guardar captura publica protegida
+ESPACIO: Gestionar menus y mesa despejada
+M: Omitir o restaurar verificacion de mesa
+1 / 2 / 3: Seleccionar jugadores
+J: Cambiar jugadores entre rondas
+HIT / STAY: Exclusivamente mediante gestos
+
+Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+[INTERVALO LARGO] 1223.018 ms
+[PREPARACION DE RONDA] 1
+Jugadores: 3
+Cartas disponibles: 52
+Ciclo: 1
+Estado: INITIAL_DEAL
+[MESA] Omision excepcional habilitada.
+Comprueba fisicamente la mesa.
+ESPACIO: Confirmar | M: Cancelar
+[MESA] Confirmacion excepcional del operador.
+
+[MESA CONFIRMADA POR OPERADOR]
+[REPARTO AUTORIZADO] 1
+Cartas disponibles: 52
+Realiza el reparto inicial.
+
+======================================================================
+[REGISTRADO] REPARTO AUTOMATICO
+Ronda: 1
+Ciclo: 1
+Cartas al comenzar: 52
+======================================================================
+PLAYER_1 ('2_D', '3_T') | Total: 5
+PLAYER_2 ('K_C', '6_T') | Total: 16
+PLAYER_3 ('5_P', 'A_P') | Total: 6/16
+DEALER: ('10_P', '??')
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_1
+Cartas restantes: 44
+Eventos oficiales: 8
+Antiguedad al adoptar: 49.955 ms
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 44
+Eventos oficiales: 8
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_1
+[GESTO VALIDADO] PLAYER_1 Gesture.HIT
+[GESTO CONFIRMADO] PLAYER_1 Gesture.HIT | ID: 1
+
+[DECISION GESTUAL OFICIAL] PLAYER_1 HIT | ID: 1
+Estado: PLAYER_WAIT_CARD
+Jugador activo: PLAYER_1
+Restantes: 44
+Eventos: 9
+
+[MESA] WAITING | Esperando carta adicional solicitada
+[MESA] MISMATCH | Mas de una carta adicional
+[MESA] WAITING | Faltan cartas oficiales
+[MESA] MISMATCH | Mas de una carta adicional
+[MESA] WAITING | Esperando estabilidad de la mesa
+[MESA] NEW_CARD_READY | Carta adicional visualmente autorizable
+
+[CARTA ADICIONAL REGISTRADA]
+Jugador: PLAYER_1
+Carta: 8_D
+Mano: ('2_D', '3_T', '8_D')
+Total: 13
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_1
+Restantes: 43
+Eventos: 10
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 43
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_1
+[MESA] MISMATCH | Cartas inesperadas durante decision
+[RECOMENDACION RETIRADA] Cartas inesperadas durante decision
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 43
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] MISMATCH | Cartas inesperadas durante decision
+[RECOMENDACION RETIRADA] Cartas inesperadas durante decision
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] MISMATCH | Identidades visuales duplicadas
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 43
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] MISMATCH | Cartas inesperadas durante decision
+[RECOMENDACION RETIRADA] Cartas inesperadas durante decision
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 43
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 43
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[GESTO VALIDADO] PLAYER_1 Gesture.HIT
+[GESTO CONFIRMADO] PLAYER_1 Gesture.HIT | ID: 2
+
+[DECISION GESTUAL OFICIAL] PLAYER_1 HIT | ID: 2
+Estado: PLAYER_WAIT_CARD
+Jugador activo: PLAYER_1
+Restantes: 43
+Eventos: 11
+
+[MESA] WAITING | Esperando carta adicional solicitada
+[MESA] MISMATCH | Mas de una carta adicional
+[MESA] WAITING | Esperando estabilidad de la mesa
+[MESA] NEW_CARD_READY | Carta adicional visualmente autorizable
+
+[CARTA ADICIONAL REGISTRADA]
+Jugador: PLAYER_1
+Carta: Q_T
+Mano: ('2_D', '3_T', '8_D', 'Q_T')
+Total: 23
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_2
+Restantes: 42
+Eventos: 12
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_2
+Recomendacion: pedir
+Cartas restantes: 42
+Eventos oficiales: 12
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_2
+[GESTO VALIDADO] PLAYER_2 Gesture.STAY
+[GESTO CONFIRMADO] PLAYER_2 Gesture.STAY | ID: 3
+
+[DECISION GESTUAL OFICIAL] PLAYER_2 STAND | ID: 3
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_3
+Restantes: 42
+Eventos: 13
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_3
+Recomendacion: pedir
+Cartas restantes: 42
+Eventos oficiales: 13
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_3
+[GESTO VALIDADO] PLAYER_3 Gesture.STAY
+[GESTO CONFIRMADO] PLAYER_3 Gesture.STAY | ID: 4
+
+[DECISION GESTUAL OFICIAL] PLAYER_3 STAND | ID: 4
+Estado: DEALER_REVEAL
+Jugador activo: None
+Restantes: 42
+Eventos: 14
+
+[DEALER] DEALER: VOLTEA LA CARTA
+[DEALER] Esperando carta frontal visible
+[DEALER] Manos de jugadores inconsistentes
+[DEALER] Esperando estabilidad visual
+
+[REVELACION AUTOMATICA]
+Carta: 9_D
+Mano dealer: ('10_P', '9_D')
+Total dealer: 19
+Estado: DEALER_TURN
+Restantes: 42
+Eventos: 15
+[DEALER] Evaluando dealer
+[DEALER] Esperando estabilidad visual
+
+[EVALUACION AUTOMATICA DEALER]
+Mano dealer: ('10_P', '9_D')
+Total dealer: 19
+Estado: ROUND_RESULTS
+Restantes: 42
+Eventos: 16
+
+============================================================
+RESULTADOS OFICIALES
+============================================================
+{'PLAYER_1': {'outcome': 'LOSS', 'reason': 'PLAYER_BUST', 'label': 'PIERDE', 'player_total': 23, 'dealer_total': 19, 'player_blackjack': False, 'dealer_blackjack': False, 'reward': -1, 'message': 'Pierdes porque superaste 21 con 23 puntos.'}, 'PLAYER_2': {'outcome': 'LOSS', 'reason': 'LOWER_SCORE', 'label': 'PIERDE', 'player_total': 16, 'dealer_total': 19, 'player_blackjack': False, 'dealer_blackjack': False, 'reward': -1, 'message': 'Pierdes con 16 puntos contra 19 del dealer.'}, 'PLAYER_3': {'outcome': 'LOSS', 'reason': 'LOWER_SCORE', 'label': 'PIERDE', 'player_total': 16, 'dealer_total': 19, 'player_blackjack': False, 'dealer_blackjack': False, 'reward': -1, 'message': 'Pierdes con 16 puntos contra 19 del dealer.'}}
+[DEALER] RONDA FINALIZADA
+[PASS] Consumo e historial de ronda verificados.
+
+[RONDA ARCHIVADA] 1
+Consumo: 10
+Eventos: 16
+Restantes: 42
+[PREPARACION DE RONDA] 2
+Jugadores: 3
+Cartas disponibles: 42
+Ciclo: 1
+Estado: INITIAL_DEAL
+[MESA] Omision excepcional habilitada.
+Comprueba fisicamente la mesa.
+ESPACIO: Confirmar | M: Cancelar
+[MESA] Confirmacion excepcional del operador.
+
+[MESA CONFIRMADA POR OPERADOR]
+[REPARTO AUTORIZADO] 2
+Cartas disponibles: 42
+Realiza el reparto inicial.
+
+======================================================================
+[REGISTRADO] REPARTO AUTOMATICO
+Ronda: 2
+Ciclo: 1
+Cartas al comenzar: 42
+======================================================================
+PLAYER_1 ('2_T', '3_D') | Total: 5
+PLAYER_2 ('K_T', '7_T') | Total: 17
+PLAYER_3 ('4_P', 'A_C') | Total: 5/15
+DEALER: ('J_C', '??')
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_1
+Cartas restantes: 34
+Eventos oficiales: 8
+Antiguedad al adoptar: 51.884 ms
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+[ANALISIS LARGO] 268.718 ms
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 34
+Eventos oficiales: 8
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_1
+[INTERVALO LARGO] 329.748 ms
+[GESTO VALIDADO] PLAYER_1 Gesture.HIT
+[GESTO CONFIRMADO] PLAYER_1 Gesture.HIT | ID: 5
+
+[DECISION GESTUAL OFICIAL] PLAYER_1 HIT | ID: 5
+Estado: PLAYER_WAIT_CARD
+Jugador activo: PLAYER_1
+Restantes: 34
+Eventos: 9
+
+[MESA] WAITING | Esperando carta adicional solicitada
+[MESA] MISMATCH | Identidades visuales duplicadas
+[MESA] WAITING | Esperando estabilidad de la mesa
+[MESA] NEW_CARD_READY | Carta adicional visualmente autorizable
+
+[CARTA ADICIONAL REGISTRADA]
+Jugador: PLAYER_1
+Carta: 6_D
+Mano: ('2_T', '3_D', '6_D')
+Total: 11
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_1
+Restantes: 33
+Eventos: 10
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_1
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] MISMATCH | Cartas inesperadas durante decision
+[RECOMENDACION RETIRADA] Cartas inesperadas durante decision
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] MISMATCH | Cartas inesperadas durante decision
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[RECOMENDACION RETIRADA] Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[MESA] MISMATCH | Cartas inesperadas durante decision
+[RECOMENDACION RETIRADA] Cartas inesperadas durante decision
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] MISMATCH | Cartas inesperadas durante decision
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_1
+Recomendacion: pedir
+Cartas restantes: 33
+Eventos oficiales: 10
+Confirmacion manual: NO
+
+[GESTO VALIDADO] PLAYER_1 Gesture.HIT
+[GESTO CONFIRMADO] PLAYER_1 Gesture.HIT | ID: 6
+
+[DECISION GESTUAL OFICIAL] PLAYER_1 HIT | ID: 6
+Estado: PLAYER_WAIT_CARD
+Jugador activo: PLAYER_1
+Restantes: 33
+Eventos: 11
+
+[MESA] WAITING | Esperando carta adicional solicitada
+[MESA] MISMATCH | Identidades visuales duplicadas
+[MESA] WAITING | Faltan cartas oficiales
+[MESA] MISMATCH | Carta adicional previamente utilizada
+[MESA] WAITING | Faltan cartas oficiales
+[MESA] MISMATCH | Carta adicional previamente utilizada
+[MESA] WAITING | Faltan cartas oficiales
+[MESA] MISMATCH | Mas de una carta adicional
+[MESA] WAITING | Faltan cartas oficiales
+[MESA] MISMATCH | Identidades visuales duplicadas
+[MESA] WAITING | Esperando estabilidad de la mesa
+[MESA] NEW_CARD_READY | Carta adicional visualmente autorizable
+
+[CARTA ADICIONAL REGISTRADA]
+Jugador: PLAYER_1
+Carta: Q_C
+Mano: ('2_T', '3_D', '6_D', 'Q_C')
+Total: 21
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_2
+Restantes: 32
+Eventos: 12
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_2
+Recomendacion: plantarse
+Cartas restantes: 32
+Eventos oficiales: 12
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_2
+[GESTO VALIDADO] PLAYER_2 Gesture.STAY
+[GESTO CONFIRMADO] PLAYER_2 Gesture.STAY | ID: 7
+
+[DECISION GESTUAL OFICIAL] PLAYER_2 STAND | ID: 7
+Estado: PLAYER_TURN
+Jugador activo: PLAYER_3
+Restantes: 32
+Eventos: 13
+
+[MESA] WAITING | Esperando evidencia visual suficiente
+[MESA] RECONCILED | Manos oficiales reconciliadas
+
+[MANO CONFIRMADA]
+Jugador: PLAYER_3
+Recomendacion: pedir
+Cartas restantes: 32
+Eventos oficiales: 13
+Confirmacion manual: NO
+
+[GESTOS HABILITADOS] PLAYER_3
+[GESTO VALIDADO] PLAYER_3 Gesture.STAY
+[GESTO CONFIRMADO] PLAYER_3 Gesture.STAY | ID: 8
+
+[DECISION GESTUAL OFICIAL] PLAYER_3 STAND | ID: 8
+Estado: DEALER_REVEAL
+Jugador activo: None
+Restantes: 32
+Eventos: 14
+
+[DEALER] DEALER: VOLTEA LA CARTA
+[DEALER] Esperando carta frontal visible
+[DEALER] Manos de jugadores inconsistentes
+[DEALER] Esperando estabilidad visual
+
+[REVELACION AUTOMATICA]
+Carta: 8_C
+Mano dealer: ('J_C', '8_C')
+Total dealer: 18
+Estado: DEALER_TURN
+Restantes: 32
+Eventos: 15
+[DEALER] Evaluando dealer
+[DEALER] Esperando estabilidad visual
+
+[EVALUACION AUTOMATICA DEALER]
+Mano dealer: ('J_C', '8_C')
+Total dealer: 18
+Estado: ROUND_RESULTS
+Restantes: 32
+Eventos: 16
+
+============================================================
+RESULTADOS OFICIALES
+============================================================
+{'PLAYER_1': {'outcome': 'WIN', 'reason': 'HIGHER_SCORE', 'label': 'GANA', 'player_total': 21, 'dealer_total': 18, 'player_blackjack': False, 'dealer_blackjack': False, 'reward': 1, 'message': 'Ganas con 21 puntos contra 18 del dealer.'}, 'PLAYER_2': {'outcome': 'LOSS', 'reason': 'LOWER_SCORE', 'label': 'PIERDE', 'player_total': 17, 'dealer_total': 18, 'player_blackjack': False, 'dealer_blackjack': False, 'reward': -1, 'message': 'Pierdes con 17 puntos contra 18 del dealer.'}, 'PLAYER_3': {'outcome': 'LOSS', 'reason': 'LOWER_SCORE', 'label': 'PIERDE', 'player_total': 15, 'dealer_total': 18, 'player_blackjack': False, 'dealer_blackjack': False, 'reward': -1, 'message': 'Pierdes con 15 puntos contra 18 del dealer.'}}
+[DEALER] RONDA FINALIZADA
+[PASS] Consumo e historial de ronda verificados.
+
+[RONDA ARCHIVADA] 2
+Consumo: 10
+Eventos: 16
+Restantes: 32
+
+======================================================================
+RESULTADOS BLACKJACK21 V3 GESTUAL
+======================================================================
+Jugadores: 3
+Fotogramas: 11711
+Fotogramas con reconocimiento: 1992
+Duracion: 574.663s
+FPS promedio global: 20.379
+Vision promedio: 13.959 ms
+Vision maxima: 21.735 ms
+Coordinador promedio: 1.456 ms
+Coordinador maximo: 9.741 ms
+Registros automaticos: 2
+
+RECONCILIACION AUTOMATICA
+Fotogramas: 5652
+Procesamiento promedio: 17.571 ms
+Procesamiento maximo: 23.951 ms
+Habilitaciones de recomendacion: 41
+Retiradas de recomendacion: 33
+Recomendacion activa al finalizar: False
+
+AUDITORIA TEMPORAL
+Intervalo promedio entre fotogramas: 49.069 ms
+Intervalo maximo entre fotogramas: 1223.018 ms
+Intervalos superiores a 250 ms: 2
+Llamadas al sistema inteligente: 2488
+Tiempo inteligente promedio: 2.560 ms
+Tiempo inteligente maximo: 268.718 ms
+Llamadas superiores a 200 ms: 1
+
+TURNO AUTOMATICO DEALER
+Fotogramas dealer: 444
+Procesamiento dealer promedio: 11.120 ms
+Procesamiento dealer maximo: 33.251 ms
+Revelaciones automaticas: 2
+Evaluaciones automaticas: 2
+Cartas adicionales dealer: 0
+Rondas completas durante la sesion: 2
+Ronda incompleta al finalizar: False
+
+PANELES DEFINITIVOS V3
+Renderizados: 395
+Reutilizaciones: 11316
+Cambios A/B: 0
+Actualizaciones del relleno: 272
+Reutilizaciones del relleno: 630
+Procesamiento del panel promedio: 0.972 ms
+Procesamiento del panel maximo: 14.873 ms
+Composicion promedio: 0.340 ms
+
+INTEGRACION GESTUAL
+Fotogramas gestuales: 4636
+Gestos validados: 8
+Gestos confirmados: 8
+Gestos ejecutados: 8
+Gestos cancelados: 0
+Teclas HIT/STAY ignoradas: 0
+Procesamiento gestual promedio global: 0.392 ms
+Procesamiento gestual maximo: 5.985 ms
+[PASS] Todas las decisiones proceden de gestos.
+[PASS] Identificadores de decisiones unicos.
+
+ACCIONES OFICIALES
+Decisiones HIT: 4
+Decisiones STAY: 4
+Cartas adicionales automaticas: 4
+Decisiones bloqueadas: 0
+
+======================================================================
+AUDITORIA MULTIRRONDA
+======================================================================
+Rondas completadas: 2
+Barajados: 0
+Ciclo actual: 1
+Cartas consumidas en rondas archivadas: 20
+Eventos oficiales archivados: 32
+Confirmaciones visuales de mesa: 0
+Confirmaciones excepcionales de mesa: 2
+Confirmaciones totales de preparacion: 2
+Rechazos de mesa ocupada: 0
+[RONDA] 1 | Jugadores: 3 | Ciclo: 1 | Consumo: 10 | Restantes: 42 | Eventos: 16
+[RONDA] 2 | Jugadores: 3 | Ciclo: 1 | Consumo: 10 | Restantes: 32 | Eventos: 16
+[PASS] Todos los historiales archivados son reproducibles.
+Confirmaciones manuales de cartas: 0
+Confirmaciones manuales durante turnos: 0
+Carta oculta revelada: True
+Capturas publicas: 0
+Estado final: SESSION_ENDED
+Cartas restantes: 32
+Eventos oficiales: 32
+Archivos fuente protegidos: 185
+Archivos fuente modificados: 0
+Archivos fuente nuevos: 0
+Dependencias nuevas: 0
+Version manual: INTACTA
+Panel A definitivo: INTACTO
+Panel B definitivo: INTACTO
+Registro: /home/nuca/BlackjackAutomaticCaptures/V3_GESTUAL_20261208_154902_451304/physical_initial_deal.csv
+DIRECTORIO: /home/nuca/BlackjackAutomaticCaptures/V3_GESTUAL_20261208_154902_451304
+[PASS] REPARTO FISICO AUTOMATICO REGISTRADO.
+[FIN] DIAGNOSTICO FISICO FINALIZADO.
+[OK] Integridad de ambos modelos verificada.
+[OK] Archivos originales protegidos.
+
+=================================================================
+RESULTADOS CNN-08.8
+=================================================================
+Cargas de CNN V8: 1
+CNN original: INTACTA
+CNN experimental: INTACTA
+Dataset original: INTACTO
+Archivos fuente modificados: 0
+Motor: INTACTO
+Detector Otsu: INTACTO
+Entrenamientos adicionales: 0
+[OK] Uso de CNN V8 comprobado.

@@ -1,0 +1,61 @@
+{
+  "static": {
+    "TEST_ORIGINAL": {
+      "V7.1": {
+        "samples": 291,
+        "correct": 291,
+        "accuracy": 1.0,
+        "qualified": 0.993127147766323,
+        "mean_correct_confidence": 0.9936421427530112,
+        "min_correct_confidence": 0.7700242400169373,
+        "wrong_high_confidence": 0
+      },
+      "V8": {
+        "samples": 291,
+        "correct": 291,
+        "accuracy": 1.0,
+        "qualified": 1.0,
+        "mean_correct_confidence": 0.9954092945020223,
+        "min_correct_confidence": 0.8920523524284363,
+        "wrong_high_confidence": 0
+      }
+    },
+    "TEST_PROBLEMATICO": {
+      "V7.1": {
+        "samples": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "qualified": 0.7,
+        "mean_correct_confidence": 0.8683921471238136,
+        "min_correct_confidence": 0.4700939357280731,
+        "wrong_high_confidence": 0
+      },
+      "V8": {
+        "samples": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "qualified": 1.0,
+        "mean_correct_confidence": 0.98905248939991,
+        "min_correct_confidence": 0.9357821941375732,
+        "wrong_high_confidence": 0
+      }
+    }
+  },
+  "temporal": {
+    "V7.1": {
+      "passed": 5,
+      "total": 20,
+      "position_3": 4,
+      "position_4": 1
+    },
+    "V8": {
+      "passed": 20,
+      "total": 20,
+      "position_3": 10,
+      "position_4": 10
+    }
+  },
+  "regressions": [],
+  "original_sha256": "fba20e543c012d270f1a4e6de83dd2c76c3b878a99d08c8f948c7761626026c5",
+  "candidate_sha256": "803f4aaee51faaed6e53e3030a8cb45f06c673560c5d832a76810845b2344dfe"
+}

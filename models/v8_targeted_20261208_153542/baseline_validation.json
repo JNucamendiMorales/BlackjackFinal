@@ -1,0 +1,16 @@
+{
+  "original": {
+    "samples": 234,
+    "accuracy": 1.0,
+    "qualified": 1.0,
+    "true_confidence": 0.9950638469467815,
+    "loss": 0.0050039966710102865
+  },
+  "targeted": {
+    "samples": 40,
+    "accuracy": 1.0,
+    "qualified": 0.95,
+    "true_confidence": 0.955816674232483,
+    "loss": 0.04821251034736633
+  }
+}

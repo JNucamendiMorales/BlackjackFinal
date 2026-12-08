@@ -53,3 +53,7 @@ Thumbs.db
 
 # El dataset, las auditorias, las evaluaciones
 # y los recursos de audio deben conservarse.
+
+# CNN definitiva V8 - 52 clases
+!/models/v8_targeted_20261208_153542/best_model.pth
+!/models/v8_targeted_20261208_153542/inference_model.pth

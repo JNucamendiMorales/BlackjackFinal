@@ -1,0 +1,72 @@
+======================================================================
+FINAL-01.1 - INTEGRACION PERMANENTE CNN V8
+======================================================================
+[OK] src/vision/vision_adapter.py
+[OK] src/vision/recognize_cards_v7_1.py
+[OK] src/vision/hidden_card_detector.py
+[OK] src/interface/blackjack_gestural_live.py
+[OK] src/interface/test_full_session_intelligent_live.py
+[OK] models/v7_1_definitive_01/inference_model.pth
+[OK] models/v8_targeted_20261208_153542/inference_model.pth
+[OK] Sintaxis: src/vision/recognize_cards_v8.py
+[OK] Sintaxis: src/vision/recognizer_factory.py
+[OK] Sintaxis: src/interface/blackjack_gestural_live.py
+[OK] Sintaxis: src/interface/test_full_session_intelligent_live.py
+[OK] Respaldo: /home/nuca/.blackjack_backups/FINAL-01.1/20261208_163049_158196
+[OK] Componentes protegidos intactos.
+[CNN] Modelo V7.1 activado.
+[OK] Carga e inferencia: v7_1
+[CNN] Modelo V8 activado.
+[CNN] SHA256: 803f4aaee51faaed6e53e3030a8cb45f06c673560c5d832a76810845b2344dfe
+[CNN] Clases: 52
+[CNN] Parametros: 235588
+[OK] Carga e inferencia: v8
+usage: blackjack_gestural_live.py [-h] [--players {1,2,3}] [--camera CAMERA]
+                                  [--diagnostic] [--cnn {v7_1,v8}]
+
+options:
+  -h, --help         show this help message and exit
+  --players {1,2,3}
+  --camera CAMERA
+  --diagnostic       Mostrar detalles adicionales de reconciliacion.
+  --cnn {v7_1,v8}    Modelo neuronal local.
+
+usage: test_full_session_intelligent_live.py [-h]
+                                             [--profile {home,school,school_alt}]
+                                             [--players {1,2,3}]
+                                             [--camera CAMERA]
+                                             [--cnn {v7_1,v8}]
+
+options:
+  -h, --help            show this help message and exit
+  --profile {home,school,school_alt}
+  --players {1,2,3}
+  --camera CAMERA
+  --cnn {v7_1,v8}       Modelo neuronal local.
+
+
+======================================================================
+RESULTADOS FINAL-01.1
+======================================================================
+806c68f076296b62f6cdb36b59c9382db597011254d368e8b4d55f41bc6b83c6 src/vision/recognize_cards_v8.py
+c6e3629f8eb9166abd1b53833fe267a3ee0ab0991155d77c36d593f79fae4132 src/vision/recognizer_factory.py
+96e11b9de20f09e22caded82b88b39836ed478329e95b44a25d314bede66adfa src/interface/blackjack_gestural_live.py
+431ce41ec27de93f175f86c204ebeec00b82f31eab94354463a3afb162f362f8 src/interface/test_full_session_intelligent_live.py
+Archivos fuente anteriores: 185
+Archivos fuente nuevos: 2
+Archivos fuente modificados: 2
+Archivos fuente actuales: 187
+V1 predeterminada: CNN V7.1
+V3 predeterminada: CNN V8
+Seleccion alternativa: --cnn
+Modelos neuronales: INTACTOS
+Detector Otsu: INTACTO
+Motor Blackjack: INTACTO
+Sistema inteligente: INTACTO
+BlackjackFinal: INTACTO
+Entrenamientos adicionales: 0
+Camara utilizada: NO
+Commits realizados: 0
+Push realizados: 0
+Respaldo: /home/nuca/.blackjack_backups/FINAL-01.1/20261208_163049_158196
+[PASS] INTEGRACION PERMANENTE COMPLETADA.

@@ -1,0 +1,104 @@
+======================================================================
+CNN-08.4 - AUDITORIA DEL DATASET
+======================================================================
+[OK] Integridad original verificada.
+[OK] 1560 imagenes originales verificadas.
+[OK] train | Imagenes: 300 | Colocaciones: 50
+[OK] val | Imagenes: 40 | Colocaciones: 20
+
+REVISION DE LA CONFIGURACION 9 DEL CICLO 1
+Comprueba que las cartas sean realmente 8_P y Q_T.
+Ignora las predicciones incorrectas de la CNN.
+Y: etiquetas correctas.
+N: excluir las seis muestras.
+Q: cancelar sin entrenar.
+Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/nuca/BlackjackPrototype/.venv/lib/python3.12/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+[OK] Etiquetas de captura 9 verificadas.
+[OK] 20 muestras independientes reservadas.
+[OK] Distribucion definitiva: {'train': 1335, 'test': 311, 'val': 274}
+[OK] 52 clases conservadas.
+[OK] Sin duplicados exactos entre conjuntos.
+[PASS] AUDITORIA COMPLETADA.
+
+CNN ORIGINAL - VALIDACION
+Original | Exactitud=100.00% | Aptas=100.00% | Conf.real=99.51% | Loss=0.00500
+Nuevas | Exactitud=100.00% | Aptas=95.00% | Conf.real=95.58% | Loss=0.04821
+
+======================================================================
+CNN-08.5 - ENTRENAMIENTO V8 TARGETED
+======================================================================
+Pesos iniciales: CNN propia V7.1
+Epocas: 40
+Dispositivo: cpu
+Destino: /home/nuca/BlackjackPrototype/models/v8_targeted_20261208_153542
+Epoca 01/40 | Train=82.70% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 02/40 | Train=84.12% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 03/40 | Train=85.24% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 04/40 | Train=84.42% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 05/40 | Train=86.59% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 06/40 | Train=85.77% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 07/40 | Train=85.32% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 08/40 | Train=85.62% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 09/40 | Train=87.34% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 10/40 | Train=85.47% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 11/40 | Train=85.02% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 12/40 | Train=85.54% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 13/40 | Train=85.92% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 14/40 | Train=86.82% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 15/40 | Train=87.12% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 16/40 | Train=85.24% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 17/40 | Train=87.04% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 18/40 | Train=85.92% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 19/40 | Train=87.12% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 20/40 | Train=86.44% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 21/40 | Train=87.42% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 22/40 | Train=86.29% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 23/40 | Train=85.77% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 24/40 | Train=86.59% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 25/40 | Train=86.29% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 26/40 | Train=86.97% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 27/40 | Train=85.84% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 28/40 | Train=86.22% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 29/40 | Train=86.37% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% | MEJOR
+Epoca 30/40 | Train=84.49% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 31/40 | Train=87.27% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 32/40 | Train=85.69% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 33/40 | Train=85.84% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 34/40 | Train=86.37% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 35/40 | Train=85.62% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 36/40 | Train=85.62% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 37/40 | Train=84.42% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 38/40 | Train=87.42% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 39/40 | Train=84.34% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+Epoca 40/40 | Train=86.74% | Val.original=100.00% | Val.nueva=100.00% | Aptas nuevas=100.00% 
+
+Mejor epoca adicional: 29
+V8 validacion original | Exactitud=100.00% | Aptas=100.00% | Conf.real=99.64% | Loss=0.00367
+V8 validacion nueva | Exactitud=100.00% | Aptas=100.00% | Conf.real=99.60% | Loss=0.00401
+Modelo experimental: /home/nuca/BlackjackPrototype/models/v8_targeted_20261208_153542/inference_model.pth
+SHA256 experimental: 803f4aaee51faaed6e53e3030a8cb45f06c673560c5d832a76810845b2344dfe
+[OK] Integridad original verificada.
+
+======================================================================
+RESULTADOS CNN-08.5
+======================================================================
+Duracion: 142.282 s
+Mejor epoca: 29
+CNN original: INTACTA
+Dataset original: INTACTO
+V3 Gestual: INTACTA
+Prueba independiente: NO UTILIZADA PARA ENTRENAR
+Archivos fuente modificados: 0
+Dependencias nuevas: 0
+Directorio: /home/nuca/BlackjackPrototype/models/v8_targeted_20261208_153542
+[FIN] ENTRENAMIENTO EXPERIMENTAL COMPLETADO.

@@ -1,0 +1,46 @@
+======================================================================
+FINAL-03.1 - MIGRACION SEGURA
+======================================================================
+[OK] 352 archivos congelados intactos.
+[OK] Plan completo verificado.
+Archivos identicos: 2112
+Archivos nuevos: 457
+Conflictos: 0
+[COPIA] 50/457
+[COPIA] 100/457
+[COPIA] 150/457
+[COPIA] 200/457
+[COPIA] 250/457
+[COPIA] 300/457
+[COPIA] 350/457
+[COPIA] 400/457
+[COPIA] 450/457
+[OK] 2569 archivos coinciden con sus originales.
+[OK] Dataset portable completo.
+[OK] 1920 imagenes disponibles en Final.
+[OK] 52 clases verificadas.
+[OK] Prototype permanece intacto.
+
+======================================================================
+RESULTADOS FINAL-03.1
+======================================================================
+Archivos seleccionados: 2569
+Archivos copiados: 457
+Archivos identicos conservados: 2112
+Archivos sobrescritos: 0
+Archivos anteriores eliminados: 0
+Archivos verificados mediante SHA256: 2569
+Imagenes del dataset: 1920
+Distribucion: {'train': 1335, 'test': 311, 'val': 274}
+Clases: 52
+Prototype: INTACTO
+Motor Blackjack: INTACTO
+CNN V7.1: INTACTA
+CNN V8: INTACTA
+Configuraciones: INTACTAS
+Entrenamientos realizados: 0
+Commits realizados: 0
+Push realizados: 0
+Repositorio destino: /home/nuca/BlackjackFinal
+Registro: /home/nuca/BlackjackReleaseRecords/20261208_164946_895551
+[PASS] MIGRACION SEGURA COMPLETADA.

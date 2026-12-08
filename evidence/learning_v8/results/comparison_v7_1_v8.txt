@@ -1,0 +1,151 @@
+======================================================================
+CNN-08.6 - COMPARATIVA INDEPENDIENTE V7.1 VS V8
+======================================================================
+[OK] Integridad verificada.
+[OK] CNN V7.1 cargada.
+[OK] CNN V8 cargada independientemente.
+[OK] Misma arquitectura y preprocesamiento.
+
+======================================================================
+TEST_ORIGINAL
+======================================================================
+V7.1 | Exactitud=100.00% | Aptas=99.31% | Errores confiados=0
+V8 | Exactitud=100.00% | Aptas=100.00% | Errores confiados=0
+
+======================================================================
+TEST_PROBLEMATICO
+======================================================================
+V7.1 | Exactitud=100.00% | Aptas=70.00% | Errores confiados=0
+V8 | Exactitud=100.00% | Aptas=100.00% | Errores confiados=0
+
+======================================================================
+REGRESION DE 52 IDENTIDADES
+======================================================================
+10_C | V7.1=100.00% | V8=100.00% | OK
+10_D | V7.1=100.00% | V8=100.00% | OK
+10_P | V7.1=100.00% | V8=100.00% | OK
+10_T | V7.1=100.00% | V8=100.00% | OK
+2_C | V7.1=100.00% | V8=100.00% | OK
+2_D | V7.1=100.00% | V8=100.00% | OK
+2_P | V7.1=100.00% | V8=100.00% | OK
+2_T | V7.1=100.00% | V8=100.00% | OK
+3_C | V7.1=100.00% | V8=100.00% | OK
+3_D | V7.1=100.00% | V8=100.00% | OK
+3_P | V7.1=100.00% | V8=100.00% | OK
+3_T | V7.1=100.00% | V8=100.00% | OK
+4_C | V7.1=100.00% | V8=100.00% | OK
+4_D | V7.1=100.00% | V8=100.00% | OK
+4_P | V7.1=100.00% | V8=100.00% | OK
+4_T | V7.1=100.00% | V8=100.00% | OK
+5_C | V7.1=100.00% | V8=100.00% | OK
+5_D | V7.1=100.00% | V8=100.00% | OK
+5_P | V7.1=100.00% | V8=100.00% | OK
+5_T | V7.1=100.00% | V8=100.00% | OK
+6_C | V7.1=100.00% | V8=100.00% | OK
+6_D | V7.1=100.00% | V8=100.00% | OK
+6_P | V7.1=100.00% | V8=100.00% | OK
+6_T | V7.1=100.00% | V8=100.00% | OK
+7_C | V7.1=100.00% | V8=100.00% | OK
+7_D | V7.1=100.00% | V8=100.00% | OK
+7_P | V7.1=100.00% | V8=100.00% | OK
+7_T | V7.1=100.00% | V8=100.00% | OK
+8_C | V7.1=100.00% | V8=100.00% | OK
+8_D | V7.1=100.00% | V8=100.00% | OK
+8_P | V7.1=100.00% | V8=100.00% | OK
+8_T | V7.1=100.00% | V8=100.00% | OK
+9_C | V7.1=100.00% | V8=100.00% | OK
+9_D | V7.1=100.00% | V8=100.00% | OK
+9_P | V7.1=100.00% | V8=100.00% | OK
+9_T | V7.1=100.00% | V8=100.00% | OK
+A_C | V7.1=100.00% | V8=100.00% | OK
+A_D | V7.1=100.00% | V8=100.00% | OK
+A_P | V7.1=100.00% | V8=100.00% | OK
+A_T | V7.1=100.00% | V8=100.00% | OK
+J_C | V7.1=100.00% | V8=100.00% | OK
+J_D | V7.1=100.00% | V8=100.00% | OK
+J_P | V7.1=100.00% | V8=100.00% | OK
+J_T | V7.1=100.00% | V8=100.00% | OK
+K_C | V7.1=100.00% | V8=100.00% | OK
+K_D | V7.1=100.00% | V8=100.00% | OK
+K_P | V7.1=100.00% | V8=100.00% | OK
+K_T | V7.1=100.00% | V8=100.00% | OK
+Q_C | V7.1=100.00% | V8=100.00% | OK
+Q_D | V7.1=100.00% | V8=100.00% | OK
+Q_P | V7.1=100.00% | V8=100.00% | OK
+Q_T | V7.1=100.00% | V8=100.00% | OK
+
+======================================================================
+COMPARATIVA DE SECUENCIAS TEMPORALES
+======================================================================
+trial_001 V7.1 POS3 3_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_001 V7.1 POS4 8_D | Exactitud=89.43% | Aptas=0.00% | Continuidad=0.00s | FAIL
+trial_001 V8 POS3 3_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_001 V8 POS4 8_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_002 V7.1 POS3 8_D | Exactitud=100.00% | Aptas=89.43% | Continuidad=1.03s | FAIL
+trial_002 V7.1 POS4 3_D | Exactitud=100.00% | Aptas=27.64% | Continuidad=0.20s | FAIL
+trial_002 V8 POS3 8_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_002 V8 POS4 3_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_003 V7.1 POS3 K_D | Exactitud=98.37% | Aptas=96.75% | Continuidad=2.84s | FAIL
+trial_003 V7.1 POS4 6_D | Exactitud=100.00% | Aptas=92.68% | Continuidad=1.96s | FAIL
+trial_003 V8 POS3 K_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_003 V8 POS4 6_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_004 V7.1 POS3 6_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_004 V7.1 POS4 K_D | Exactitud=95.12% | Aptas=75.61% | Continuidad=0.69s | FAIL
+trial_004 V8 POS3 6_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_004 V8 POS4 K_D | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_005 V7.1 POS3 10_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_005 V7.1 POS4 8_C | Exactitud=100.00% | Aptas=74.80% | Continuidad=0.78s | FAIL
+trial_005 V8 POS3 10_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_005 V8 POS4 8_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_006 V7.1 POS3 8_C | Exactitud=100.00% | Aptas=78.86% | Continuidad=0.49s | FAIL
+trial_006 V7.1 POS4 10_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_006 V8 POS3 8_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_006 V8 POS4 10_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_007 V7.1 POS3 Q_C | Exactitud=100.00% | Aptas=99.19% | Continuidad=3.47s | PASS
+trial_007 V7.1 POS4 5_C | Exactitud=100.00% | Aptas=4.07% | Continuidad=0.00s | FAIL
+trial_007 V8 POS3 Q_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_007 V8 POS4 5_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_008 V7.1 POS3 5_C | Exactitud=100.00% | Aptas=51.22% | Continuidad=0.59s | FAIL
+trial_008 V7.1 POS4 Q_C | Exactitud=95.12% | Aptas=12.20% | Continuidad=0.00s | FAIL
+trial_008 V8 POS3 5_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_008 V8 POS4 Q_C | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_009 V7.1 POS3 8_P | Exactitud=100.00% | Aptas=37.40% | Continuidad=0.15s | FAIL
+trial_009 V7.1 POS4 Q_T | Exactitud=100.00% | Aptas=96.75% | Continuidad=2.10s | FAIL
+trial_009 V8 POS3 8_P | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_009 V8 POS4 Q_T | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_010 V7.1 POS3 Q_T | Exactitud=100.00% | Aptas=97.56% | Continuidad=2.30s | FAIL
+trial_010 V7.1 POS4 8_P | Exactitud=67.48% | Aptas=13.82% | Continuidad=0.05s | FAIL
+trial_010 V8 POS3 Q_T | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+trial_010 V8 POS4 8_P | Exactitud=100.00% | Aptas=100.00% | Continuidad=5.97s | PASS
+
+======================================================================
+RESULTADOS FINALES CNN-08.6
+======================================================================
+
+MODELO: V7.1
+TEST_ORIGINAL | Exactitud=100.00% | Aptas=99.31% | Errores confiados=0
+TEST_PROBLEMATICO | Exactitud=100.00% | Aptas=70.00% | Errores confiados=0
+Continuidad 3 segundos: 5/20
+Posicion 3: 4/10
+Posicion 4: 1/10
+
+MODELO: V8
+TEST_ORIGINAL | Exactitud=100.00% | Aptas=100.00% | Errores confiados=0
+TEST_PROBLEMATICO | Exactitud=100.00% | Aptas=100.00% | Errores confiados=0
+Continuidad 3 segundos: 20/20
+Posicion 3: 10/10
+Posicion 4: 10/10
+
+Clases con regresion: []
+Referencia historica V7.1: 5/20
+Referencia reproducida: 5
+[OK] Integridad verificada.
+
+CNN original: INTACTA
+CNN experimental: INTACTA
+Dataset original: INTACTO
+Archivos fuente modificados: 0
+Entrenamientos adicionales: 0
+Camara utilizada: NO
+Directorio: /home/nuca/BlackjackPrototype/models/v8_targeted_20261208_153542/independent_evaluation
+[FIN] COMPARATIVA INDEPENDIENTE COMPLETADA.

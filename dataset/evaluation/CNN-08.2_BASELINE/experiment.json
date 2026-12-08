@@ -1,0 +1,80 @@
+{
+  "model_sha256": "fba20e543c012d270f1a4e6de83dd2c76c3b878a99d08c8f948c7761626026c5",
+  "profile": "school_alt",
+  "zone": "PLAYER_1",
+  "bounds": [
+    951,
+    8,
+    1268,
+    427
+  ],
+  "height_cm": 50,
+  "lighting": "window_open_and_artificial",
+  "purpose": "held_out_baseline",
+  "cycles": 1,
+  "layouts": [
+    [
+      "2_D",
+      "7_T",
+      "3_D",
+      "8_D"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "8_D",
+      "3_D"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "K_D",
+      "6_D"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "6_D",
+      "K_D"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "10_C",
+      "8_C"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "8_C",
+      "10_C"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "Q_C",
+      "5_C"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "5_C",
+      "Q_C"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "8_P",
+      "Q_T"
+    ],
+    [
+      "2_D",
+      "7_T",
+      "Q_T",
+      "8_P"
+    ]
+  ],
+  "confidence_threshold": 0.85,
+  "margin_threshold": 0.15,
+  "trial_seconds": 6.0
+}

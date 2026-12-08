@@ -1,0 +1,11 @@
+{
+  "session_id": "train_20261208_145136_483820",
+  "split": "train",
+  "profile": "school_alt",
+  "zone": "PLAYER_1",
+  "height_cm": 50,
+  "lighting": "window_open_and_artificial",
+  "model_sha256": "fba20e543c012d270f1a4e6de83dd2c76c3b878a99d08c8f948c7761626026c5",
+  "cycles": 5,
+  "samples_per_layout": 3
+}

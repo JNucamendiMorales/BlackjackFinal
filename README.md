@@ -1,3 +1,138 @@
+<!-- BLACKJACK21-FINAL-VERSIONS -->
+
+# Blackjack 21 — Versiones definitivas
+
+Proyecto académico de Sistemas Inteligentes.
+Reconocimiento visual mediante CNN propia, razonamiento
+en Prolog, evaluación probabilística y control multimodal.
+Ejecución local sin APIs externas ni modelos preentrenados.
+
+## Versiones oficiales
+
+| Característica | V1 Manual | V2 Gestual | V3 Multimodal |
+|---|---|---|---|
+| CNN | Sí | Sí | Sí |
+| Confirmación manual | Sí | No | No |
+| Confirmación automática | No | Sí | Sí |
+| Decisiones por teclado | Sí | No | No |
+| Gestos | No | Sí | Sí |
+| Voz | No | No | Sí |
+| ESP32 | No | No | Opcional |
+| Auditoría NFC | No | No | Opcional |
+| Prolog | Sí | Sí | Sí |
+| Motor probabilístico | Sí | Sí | Sí |
+| Paneles A/B | Sí | Sí | Sí |
+
+## Instalación en Ubuntu
+
+Requisitos: Python 3.12, SWI-Prolog, Git y webcam.
+
+```bash
+sudo apt install python3-venv swi-prolog git alsa-utils pcscd libpcsclite-dev swig
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+La instalación puede requerir Internet.
+La ejecución del juego no requiere Internet.
+
+## V1 — Manual
+
+```bash
+.venv/bin/python -m src.interface.test_full_session_intelligent_live --profile school_alt --players 3
+```
+
+## V2 — Gestual
+
+```bash
+.venv/bin/python -m src.interface.blackjack_gestural_live --players 3 --camera 0
+```
+
+## V3 — Multimodal
+
+```bash
+.venv/bin/python -m src.interface.blackjack_gestural_audio_live --players 3 --camera 0 --audio-port /dev/ttyACM0 --esp32-mic --nfc-audit
+```
+
+El puerto USB debe ajustarse al dispositivo real.
+
+### V3 con micrófono de webcam
+
+```bash
+.venv/bin/python -m src.interface.blackjack_gestural_audio_live --players 3 --camera 0 --voice-device 'plughw:CARD=WEBCAM,DEV=0' --nfc-audit
+```
+
+## Reconocimiento visual
+
+CNN V8 por defecto en V2 y V3.
+CNN V7.1 disponible como respaldo.
+Confirmación automática con confianza mínima del 85%
+durante tres segundos continuos y validaciones adicionales.
+
+## Reconocimiento vocal
+
+Extracción MFCC y comparación temporal DTW.
+Dataset propio de 70 grabaciones PCM WAV a 16000 Hz,
+16 bits y un canal.
+
+- dataset/voice/references/: 50 referencias.
+- dataset/voice/test/: 20 pruebas.
+- Exactitud evaluada: 90% (18/20).
+- Dos rechazos y ninguna clasificación incorrecta.
+
+Comandos: si, no, uno, dos, tres, hit, comer, stay,
+plantarse.
+
+La exactitud corresponde al conjunto evaluado y no
+garantiza igual rendimiento con otros hablantes.
+
+## Firmware ESP32
+
+- Original: src/communication/firmware/blackjack_audio_v2/main_original.py
+- Extendido: src/communication/firmware/blackjack_audio_v2/main.py
+
+Respaldar la placa antes de instalar el firmware.
+Conservar sus archivos WAV de reproducción.
+El dataset de reconocimiento vocal es independiente
+de los WAV utilizados para reproducir anuncios.
+
+## Auditoría NFC
+
+El lector registra la identidad real de cada carta antes
+de colocarla sobre la mesa.
+
+El NFC no interviene en el reconocimiento visual,
+motor Blackjack, recomendaciones, paneles ni decisiones.
+
+La comparación se presenta únicamente al finalizar.
+Se informa exactitud, cobertura, ausencias y ambigüedades.
+
+Respetar el orden de reparto y escanear cada carta una
+sola vez antes de colocarla. No volver a escanear la
+carta oculta cuando sea revelada.
+
+## Validación
+
+- V1 Manual: validada físicamente.
+- V2 Gestual: validada físicamente.
+- V3 con webcam: prueba funcional superada.
+- Comparador NFC: 10/10 pruebas sintéticas.
+- Controlador NFC: 13/13 pruebas sintéticas.
+- Coordinador de audio: 8/8 pruebas simuladas.
+- ESP32 e INMP441: validación física pendiente.
+- NFC ACR122U integrado: validación física pendiente.
+
+## Nomenclatura
+
+V1 Manual, V2 Gestual y V3 Multimodal son los nombres
+oficiales definitivos. Algunos archivos y registros
+históricos denominan V3 a la versión gestual.
+Sus nombres internos se conservan por compatibilidad.
+
+---
+
+## Documentación histórica
+
 # BlackjackFinal
 
 Sistema inteligente de Blackjack desarrollado para la materia

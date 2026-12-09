@@ -4,3 +4,4 @@ pillow==13.0.0
 pyscard==2.3.2
 torch==2.15.0
 torchvision==0.29.2
+pyserial==3.5
